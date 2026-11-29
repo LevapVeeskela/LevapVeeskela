@@ -25,36 +25,36 @@ browser-first roguelite with one deterministic simulation across every host.
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
-<p>Shared project memory for AI coding agents and humans. Local-first Markdown in your own git repo — no cloud, no lock-in.</p>
+<p>Local-first project memory for AI coding agents and humans. Markdown in your own git repo.</p>
 <p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
-<p>Architecture as code: Mermaid views, live-schema ER diagrams, repository scans and a draw.io bridge, synced to project memory.</p>
+<p>Architecture as code: Mermaid, live ER diagrams, repo scans and a draw.io bridge.</p>
 <p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
-<p>A council of AI experts for OpenCode: parallel multi-model review, an MCP server and a V2 plugin.</p>
+<p>A council of AI experts for OpenCode: multi-model review, MCP server and plugin.</p>
 <p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
-<p>Honest cross-platform Wi-Fi scanner for people and AI agents: macOS CoreWLAN, Linux, Windows, a CLI, Flutter and an MCP server.</p>
+<p>Cross-platform Wi-Fi scanner for people and AI agents — CLI, Flutter and MCP.</p>
 <p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
-<p>Free-first SEO control plane for humans and agents: GSC, Yandex Webmaster and Metrica, Bing/IndexNow, CrUX, PSI and scheduled reports.</p>
+<p>Free-first SEO control plane: GSC, Yandex, Bing, CrUX, PSI and scheduled reports.</p>
 <p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/tiles-map-downloader">tiles-map-downloader</a></h3>
-<p>Download map tiles from Google, Yandex, OSM or Bing by center/radius or bbox — a TypeScript npm package with a CLI.</p>
+<p>Map tiles from Google, Yandex, OSM or Bing by radius or bbox — npm + CLI.</p>
 <p><code>TypeScript</code> · <code>npm</code> · <code>maps</code></p>
 </td>
 </tr>
@@ -68,11 +68,11 @@ browser-first roguelite with one deterministic simulation across every host.
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Map-first city platform for Belarus — news, afisha, cinema, places, FX rates, services and an assistant on one map.</p>
+<p>Map-first city platform for Belarus: news, afisha, cinema, places, FX and services on one map.</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Browser-first arena horde-survival roguelite with one bit-deterministic simulation across web, phone, co-op hosts and a replay verifier.</p>
+<p>Browser-first horde-survival roguelite with one deterministic simulation across every host.</p>
 </td>
 </tr>
 </table>

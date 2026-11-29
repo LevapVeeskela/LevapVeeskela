@@ -24,36 +24,36 @@ TypeScript，后端 Go 与 .NET 服务，以及把它们交付上线的基础设
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
-<p>面向 AI 编程智能体与人类的共享项目记忆。本地优先的 Markdown，放在你自己的 git 仓库里——没有云端，没有锁定。</p>
+<p>面向 AI 编程智能体与人类的本地优先项目记忆。Markdown 存放在你自己的 git 仓库。</p>
 <p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
-<p>架构即代码：Mermaid 视图、实时数据库 ER 图、仓库扫描与 draw.io 桥接，并同步到项目记忆。</p>
+<p>架构即代码：Mermaid、实时 ER 图、仓库扫描与 draw.io 桥接。</p>
 <p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
-<p>OpenCode 的 AI 专家委员会：多模型并行评审、MCP 服务器与 V2 插件。</p>
+<p>OpenCode 的 AI 专家委员会：多模型评审、MCP 服务器与插件。</p>
 <p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
-<p>面向人与 AI 智能体的跨平台 Wi-Fi 扫描器：macOS CoreWLAN、Linux、Windows、CLI、Flutter 与 MCP 服务器。</p>
+<p>面向人与 AI 智能体的跨平台 Wi-Fi 扫描器：CLI、Flutter 与 MCP。</p>
 <p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
-<p>面向人与智能体的免费优先 SEO 控制台：GSC、Yandex Webmaster 与 Metrica、Bing/IndexNow、CrUX、PSI 与定时报告。</p>
+<p>免费优先的 SEO 控制台：GSC、Yandex、Bing、CrUX、PSI 与定时报告。</p>
 <p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/tiles-map-downloader">tiles-map-downloader</a></h3>
-<p>按中心/半径或 bbox 从 Google、Yandex、OSM 或 Bing 下载地图瓦片——带 CLI 的 TypeScript npm 包。</p>
+<p>按半径或 bbox 从 Google、Yandex、OSM 或 Bing 下载地图瓦片——npm + CLI。</p>
 <p><code>TypeScript</code> · <code>npm</code> · <code>maps</code></p>
 </td>
 </tr>
@@ -67,11 +67,11 @@ TypeScript，后端 Go 与 .NET 服务，以及把它们交付上线的基础设
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>面向白俄罗斯的地图优先城市平台——新闻、演出、电影、地点、汇率、服务与助手，全部在一张地图上。</p>
+<p>面向白俄罗斯的地图优先城市平台：新闻、演出、电影、地点、汇率与服务，全部在一张地图上。</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>浏览器优先的竞技场生存 roguelite：同一份逐位确定性模拟运行在网页、手机、合作主机与回放校验器上。</p>
+<p>浏览器优先的生存 roguelite，同一份确定性模拟运行在所有宿主上。</p>
 </td>
 </tr>
 </table>

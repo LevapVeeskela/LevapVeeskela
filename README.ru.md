@@ -26,36 +26,36 @@ Wi-Fi. Данные остаются у вас на машине, агент п�
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
-<p>Общая память проектов для AI-агентов и людей. Local-first Markdown в вашем git-репозитории — без облака и lock-in.</p>
+<p>Local-first память проектов для AI-агентов и людей. Markdown в вашем git-репозитории.</p>
 <p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
-<p>Архитектура как код: Mermaid-схемы, ER-диаграммы по живой схеме БД, сканирование репозитория и мост в draw.io — с синхронизацией в память проектов.</p>
+<p>Архитектура как код: Mermaid, ER по живой схеме БД, сканирование репозитория и draw.io.</p>
 <p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
-<p>Совет AI-экспертов для OpenCode: параллельное ревью несколькими моделями, MCP-сервер и плагин V2.</p>
+<p>Совет AI-экспертов для OpenCode: ревью несколькими моделями, MCP-сервер и плагин.</p>
 <p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
-<p>Честный кроссплатформенный Wi-Fi-сканер для людей и AI-агентов: macOS CoreWLAN, Linux, Windows, CLI, Flutter и MCP-сервер.</p>
+<p>Кроссплатформенный Wi-Fi-сканер для людей и AI-агентов: CLI, Flutter и MCP.</p>
 <p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
-<p>Бесплатный SEO-пульт для людей и агентов: GSC, Яндекс.Вебмастер и Метрика, Bing/IndexNow, CrUX, PSI и отчёты по расписанию.</p>
+<p>Бесплатный SEO-пульт: GSC, Яндекс, Bing, CrUX, PSI и отчёты по расписанию.</p>
 <p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LevapVeeskela/tiles-map-downloader">tiles-map-downloader</a></h3>
-<p>Скачивание тайлов карт из Google, Яндекс, OSM или Bing по центру/радиусу или bbox — npm-пакет на TypeScript с CLI.</p>
+<p>Тайлы карт из Google, Яндекс, OSM или Bing по радиусу или bbox — npm + CLI.</p>
 <p><code>TypeScript</code> · <code>npm</code> · <code>maps</code></p>
 </td>
 </tr>
@@ -69,11 +69,11 @@ Wi-Fi. Данные остаются у вас на машине, агент п�
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Картографическая городская платформа для Беларуси — новости, афиша, кино, места, курсы валют, сервисы и ассистент на одной карте.</p>
+<p>Картографическая городская платформа для Беларуси: новости, афиша, кино, места, валюты и сервисы на одной карте.</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Браузерный arena horde-survival roguelite: одна бит-детерминированная симуляция на веб, телефоне, co-op-хостах и в верификаторе реплеев.</p>
+<p>Браузерный horde-survival roguelite с одной детерминированной симуляцией на всех хостах.</p>
 </td>
 </tr>
 </table>
