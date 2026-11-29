@@ -8,16 +8,35 @@
   </picture>
 </p>
 
-I'm **Paul**, a senior software engineer in Minsk. I build products end to end:
-React and TypeScript on the front, Go and .NET services behind them, and the
-infrastructure that ships both.
+I'm **Paul**, a senior software engineer in Minsk with 9 years in product
+companies. I started as a full-stack developer in 2017, led a small team through
+a monolith-to-microservices rewrite in 2021, then led frontend across three
+concurrent products. Since 2022 I've been a hands-on senior engineer on a product
+team in Minsk.
 
-Most of my open-source work is **local-first, MCP-native tooling for AI agents** —
-shared project memory, architecture as code, SEO control planes, Wi-Fi diagnostics.
-Your data stays on your machine; the agent gets real tools.
+At work that means React and TypeScript on the front, Go and .NET services behind
+them; in my own products, whatever the problem needs. I'm still the person who
+designs the data model, cuts the release, reviews the pull request and takes a
+turn on call.
+
+Most of my open-source work is **local-first, MCP-native tooling for AI agents**:
+shared project memory, architecture as code, security audits, SEO control,
+Wi-Fi diagnostics. The rule is the same in every repo — your data stays on your
+machine, and the agent gets real tools instead of a chat window.
 
 I also build **LV24**, a map-first city platform for Belarus, and **Harvest**, a
 browser-first roguelite with one deterministic simulation across every host.
+
+## Career
+
+- **Product companies only.** Every role since 2017 has been inside a product
+  team — no outsourcing, no staff augmentation. The same people own the idea, the
+  code and the result.
+- **Full-stack → lead → senior.** Full-stack developer, then lead of a small team
+  and frontend lead across three products at once, now a hands-on senior engineer
+  responsible for architecture, reviews and delivery.
+- **Still shipping.** I write code, review it, ship it and stay on call. I've also
+  hired and interviewed engineers, so I know what code costs to maintain.
 
 ## Featured work
 
@@ -53,14 +72,16 @@ browser-first roguelite with one deterministic simulation across every host.
 <p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/tiles-map-downloader">tiles-map-downloader</a></h3>
-<p>Map tiles from Google, Yandex, OSM or Bing by radius or bbox — npm + CLI.</p>
-<p><code>TypeScript</code> · <code>npm</code> · <code>maps</code></p>
+<h3><a href="https://github.com/LevapVeeskela/lv24-vigil">lv24-vigil</a></h3>
+<p>Local-first security auditor and MCP server that runs on your own model.</p>
+<p><code>Go</code> · <code>MCP</code> · <code>security</code></p>
 </td>
 </tr>
 </table>
 
 <sub>Also: <a href="https://github.com/LevapVeeskela/cv">cv</a> — browser-only CV builder · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a> — deterministic trading core with pluggable agents · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
+
+**Behind closed doors:** 13 more products are in active development — an identity provider, a Rust runtime, a local-LLM code editor and more. Some will be open-sourced when they're ready.
 
 ## Live products
 
