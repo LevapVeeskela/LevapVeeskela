@@ -8,36 +8,11 @@
   </picture>
 </p>
 
-I'm **Paul**, a senior software engineer in Minsk with 9 years in product
-companies. I started as a full-stack developer in 2017, led a small team through
-a monolith-to-microservices rewrite in 2021, then led frontend across three
-concurrent products. Since 2022 I've been a hands-on senior engineer on a product
-team in Minsk.
+<div align="center"><a href="#featured-work">Open source</a> &nbsp;·&nbsp; <a href="#live-products">LV24 &amp; Harvest</a> &nbsp;·&nbsp; <a href="#career">Career</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></div>
 
-At work that means React and TypeScript on the front, Go and .NET services behind
-them; in my own products, whatever the problem needs. I'm still the person who
-designs the data model, cuts the release, reviews the pull request and takes a
-turn on call.
+I'm **Paul**, a senior software engineer in Minsk with 9 years in product companies. At work that means React and TypeScript on the front, Go and .NET services behind them; in my own products, whatever the problem needs. I'm still the person who designs the data model, cuts the release, reviews the pull request and takes a turn on call.
 
-Most of my open-source work is **local-first, MCP-native tooling for AI agents**:
-shared project memory, architecture as code, security audits, SEO control,
-Wi-Fi diagnostics. The rule is the same in every repo — your data stays on your
-machine, and the agent gets real tools instead of a chat window.
-
-I also build **LV24**, a map-first city platform for Belarus, and **Harvest**, a
-cross-platform horde-survival roguelite running one deterministic simulation on
-web, mobile and Steam desktop.
-
-## Career
-
-- **Product companies only.** Every role since 2017 has been inside a product
-  team — no outsourcing, no staff augmentation. The same people own the idea, the
-  code and the result.
-- **Full-stack → lead → senior.** Full-stack developer, then lead of a small team
-  and frontend lead across three products at once, now a hands-on senior engineer
-  responsible for architecture, reviews and delivery.
-- **Still shipping.** I write code, review it, ship it and stay on call. I've also
-  hired and interviewed engineers, so I know what code costs to maintain.
+My open-source work is mostly **local-first, MCP-native tooling for AI agents**. It runs on your machine and keeps its state in plain files, git or a local database, so an agent gets real tools instead of another chat window. I also build **LV24**, a map-first city platform for Belarus, and **Harvest**, a cross-platform horde-survival roguelite.
 
 ## Featured work
 
@@ -74,6 +49,17 @@ web, mobile and Steam desktop.
 
 - **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Cross-platform horde-survival roguelite: one deterministic simulation on web, mobile and Steam desktop.\
   `Web` · `Mobile` · `Steam`
+
+## Career
+
+| Years | Role |
+| --- | --- |
+| 2017⁠–⁠2021 | **Full-stack developer.** C#/.NET back end; Angular, Vue and React front end. |
+| 2021 | **Lead developer** of a small team rewriting a monolith into microservices. |
+| 2021⁠–⁠2022 | **Frontend team lead.** Three products in development at once; all reached production. |
+| 2022 – now | **Senior software engineer** on a product team in Minsk: architecture, code review, technical interviews. |
+
+Every role since 2017 has been inside a product company.
 
 ## Stack
 
