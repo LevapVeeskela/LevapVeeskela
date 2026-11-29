@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="726" viewBox="0 0 600 726" role="img" aria-label="工具如何协作：AI 智能体调用 MCP 服务器和 CLI，数据留在你自己的机器上">
+  <title>工具如何协作：AI 智能体调用 MCP 服务器和 CLI，数据留在你自己的机器上</title>
+  <style>
+    .pop { animation: pop 0.5s ease-out both; }
+    .down { animation: down 1.2s linear infinite; }
+    .up { animation: up 1.2s linear infinite; }
+    .glow { animation: glow 3s ease-in-out infinite; }
+    @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes down { to { stroke-dashoffset: -28; } }
+    @keyframes up { to { stroke-dashoffset: 28; } }
+    @keyframes glow { 50% { stroke-opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .pop, .down, .up, .glow { animation: none; } }
+  </style>
+  <rect width="600" height="726" rx="18" fill="#F8FAFC"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="24" y="38" font-size="18" font-weight="700" letter-spacing="2" fill="#0369A1">AI 智能体</text>
+    <g class="pop" style="animation-delay:0.18s"><rect x="24" y="58" width="150" height="40" rx="20" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/><text x="99" y="85" font-size="20" text-anchor="middle" fill="#0B1220">Claude Code</text></g>
+    <g class="pop" style="animation-delay:0.36s"><rect x="184" y="58" width="87" height="40" rx="20" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/><text x="227.5" y="85" font-size="20" text-anchor="middle" fill="#0B1220">Codex</text></g>
+    <g class="pop" style="animation-delay:0.54s"><rect x="281" y="58" width="122" height="40" rx="20" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/><text x="342" y="85" font-size="20" text-anchor="middle" fill="#0B1220">OpenCode</text></g>
+    <g class="pop" style="animation-delay:0.72s"><rect x="24" y="108" width="181" height="40" rx="20" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/><text x="114.5" y="135" font-size="20" text-anchor="middle" fill="#0B1220">任意 MCP 客户端</text></g>
+    <line class="down" x1="210" y1="154" x2="210" y2="198" stroke="#0369A1" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="up" x1="300" y1="154" x2="300" y2="198" stroke="#6D28D9" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="down" x1="390" y1="154" x2="390" y2="198" stroke="#0369A1" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
+    <g class="pop" style="animation-delay:0.90s"><rect class="glow" x="24" y="204" width="552" height="76" rx="14" fill="#FFFFFF" stroke="#0369A1" stroke-width="2.5"/><text x="300" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="#0B1220">MCP 服务器 · CLI</text><text x="300" y="264" font-size="19" text-anchor="middle" fill="#475569">每个接口背后是同一个领域核心</text></g>
+    <line class="down" x1="210" y1="286" x2="210" y2="324" stroke="#0369A1" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="up" x1="300" y1="286" x2="300" y2="324" stroke="#6D28D9" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="down" x1="390" y1="286" x2="390" y2="324" stroke="#0369A1" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
+    <g class="pop" style="animation-delay:1.08s"><rect x="24" y="330" width="269" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="40" y="361" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#0B1220">lv24-brain</text><text x="40" y="388" font-size="18" fill="#475569">记忆与交接</text></g>
+    <g class="pop" style="animation-delay:1.26s"><rect x="307" y="330" width="269" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="323" y="361" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#0B1220">consilium</text><text x="323" y="388" font-size="18" fill="#475569">多模型评审</text></g>
+    <g class="pop" style="animation-delay:1.44s"><rect x="24" y="416" width="269" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="40" y="447" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#0B1220">lv24-vigil</text><text x="40" y="474" font-size="18" fill="#475569">安全审计</text></g>
+    <g class="pop" style="animation-delay:1.62s"><rect x="307" y="416" width="269" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="323" y="447" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#0B1220">seo-optimizer</text><text x="323" y="474" font-size="18" fill="#475569">SEO 数据</text></g>
+    <g class="pop" style="animation-delay:1.80s"><rect x="24" y="502" width="269" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="40" y="533" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#0B1220">lv24-diagram</text><text x="40" y="560" font-size="18" fill="#475569">架构图</text></g>
+    <g class="pop" style="animation-delay:1.98s"><rect x="307" y="502" width="269" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="323" y="533" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#0B1220">Wifi-Explorer</text><text x="323" y="560" font-size="18" fill="#475569">Wi-Fi 诊断</text></g>
+    <line class="down" x1="210" y1="582" x2="210" y2="620" stroke="#0369A1" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="up" x1="300" y1="582" x2="300" y2="620" stroke="#6D28D9" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="down" x1="390" y1="582" x2="390" y2="620" stroke="#0369A1" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
+    <g class="pop" style="animation-delay:2.16s"><rect class="" x="24" y="626" width="552" height="76" rx="14" fill="#FFFFFF" stroke="#047857" stroke-width="2.5"/><text x="300" y="658" font-size="22" font-weight="700" text-anchor="middle" fill="#0B1220">你的机器</text><text x="300" y="686" font-size="19" text-anchor="middle" fill="#475569">git 中的 Markdown · SQLite · 本地文件 · 你自己的模型</text></g>
+  </g>
+</svg>

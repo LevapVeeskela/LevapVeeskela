@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620" role="img" aria-label="2017 年至今的职业路径">
+  <title>2017 年至今的职业路径</title>
+  <style>
+    .axis { transform-origin: 34px 28px; animation: grow 1.8s ease-out both; }
+    .row { animation: rise 0.6s ease-out both; }
+    .pulse { transform-origin: 34px 486px; animation: pulse 2s ease-out 2.2s infinite; opacity: 0; }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    @keyframes rise { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+    @keyframes pulse { from { opacity: 0.9; transform: scale(1); } to { opacity: 0; transform: scale(2.4); } }
+    @media (prefers-reduced-motion: reduce) { .axis, .row, .pulse { animation: none; } }
+  </style>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <rect class="axis" x="32" y="42" width="4" height="446" rx="2" fill="#CBD5E1"/>
+    <g class="row" style="animation-delay:0.35s">
+      
+      <circle cx="34" cy="42" r="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="4"/>
+      <text x="72" y="50" font-size="22" font-weight="600" fill="#0369A1">2017–2021</text>
+      <text x="72" y="86" font-size="28" font-weight="700" fill="#0B1220">全栈开发工程师</text>
+      <text x="72" y="120" font-size="22" fill="#334155">后端 C#/.NET，</text>
+      <text x="72" y="150" font-size="22" fill="#334155">前端 Angular、Vue 和 React。</text>
+    </g>
+    <g class="row" style="animation-delay:0.75s">
+      
+      <circle cx="34" cy="190" r="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="4"/>
+      <text x="72" y="198" font-size="22" font-weight="600" fill="#0369A1">2021</text>
+      <text x="72" y="234" font-size="28" font-weight="700" fill="#0B1220">开发负责人</text>
+      <text x="72" y="268" font-size="22" fill="#334155">带领小团队</text>
+      <text x="72" y="298" font-size="22" fill="#334155">把单体应用重写为微服务。</text>
+    </g>
+    <g class="row" style="animation-delay:1.15s">
+      
+      <circle cx="34" cy="338" r="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="4"/>
+      <text x="72" y="346" font-size="22" font-weight="600" fill="#0369A1">2021–2022</text>
+      <text x="72" y="382" font-size="28" font-weight="700" fill="#0B1220">前端团队负责人</text>
+      <text x="72" y="416" font-size="22" fill="#334155">同时推进三个产品，</text>
+      <text x="72" y="446" font-size="22" fill="#334155">全部上线。</text>
+    </g>
+    <g class="row" style="animation-delay:1.55s">
+      <circle class="pulse" cx="34" cy="486" r="10" fill="none" stroke="#047857" stroke-width="3"/>
+      <circle cx="34" cy="486" r="10" fill="#047857" stroke="#047857" stroke-width="4"/>
+      <text x="72" y="494" font-size="22" font-weight="600" fill="#047857">2022 至今</text>
+      <text x="72" y="530" font-size="28" font-weight="700" fill="#0B1220">高级软件工程师</text>
+      <text x="72" y="564" font-size="22" fill="#334155">明斯克的产品团队：</text>
+      <text x="72" y="594" font-size="22" fill="#334155">架构设计、代码评审、技术面试。</text>
+    </g>
+  </g>
+</svg>
