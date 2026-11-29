@@ -89,13 +89,9 @@
 
 ## Контакты
 
-<p>
-<a href="https://lv24.by"><img src="https://img.shields.io/badge/lv24.by-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="lv24.by"></a>
-<a href="https://harvest.lv24.by"><img src="https://img.shields.io/badge/harvest.lv24.by-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="harvest.lv24.by"></a>
-<a href="https://www.linkedin.com/in/veeskela/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/levap_veeskela/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
-<a href="https://t.me/LV24by"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></a>
-<a href="mailto:paulalexeev10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-</p>
+- **По работе:** [LinkedIn](https://www.linkedin.com/in/veeskela/) · [paulalexeev10@gmail.com](mailto:paulalexeev10@gmail.com)
+- **Инструменты для агентов:** заведите issue в нужном репозитории, например в [lv24-brain](https://github.com/LevapVeeskela/lv24-brain/issues)
+- **LV24 и Harvest:** [lv24.by](https://lv24.by) · [harvest.lv24.by](https://harvest.lv24.by) · [Telegram](https://t.me/LV24by)
+- **Ещё:** [Instagram](https://www.instagram.com/levap_veeskela/)
 
-<sub>Открыт к интересным проектам — напишите в <a href="https://t.me/LV24by">Telegram</a> или на <a href="mailto:paulalexeev10@gmail.com">почту</a>.</sub>
+Открыт к интересным проектам — напишите в [Telegram](https://t.me/LV24by) или на [почту](mailto:paulalexeev10@gmail.com).

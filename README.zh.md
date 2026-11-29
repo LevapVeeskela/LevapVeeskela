@@ -89,13 +89,9 @@
 
 ## 联系
 
-<p>
-<a href="https://lv24.by"><img src="https://img.shields.io/badge/lv24.by-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="lv24.by"></a>
-<a href="https://harvest.lv24.by"><img src="https://img.shields.io/badge/harvest.lv24.by-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="harvest.lv24.by"></a>
-<a href="https://www.linkedin.com/in/veeskela/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/levap_veeskela/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
-<a href="https://t.me/LV24by"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></a>
-<a href="mailto:paulalexeev10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-</p>
+- **招聘合作**：[LinkedIn](https://www.linkedin.com/in/veeskela/) · [paulalexeev10@gmail.com](mailto:paulalexeev10@gmail.com)
+- **智能体工具**：在你使用的仓库中提交 issue，例如 [lv24-brain](https://github.com/LevapVeeskela/lv24-brain/issues)
+- **LV24 与 Harvest**：[lv24.by](https://lv24.by) · [harvest.lv24.by](https://harvest.lv24.by) · [Telegram](https://t.me/LV24by)
+- **其他**：[Instagram](https://www.instagram.com/levap_veeskela/)
 
-<sub>欢迎有意思的项目合作——通过 <a href="https://t.me/LV24by">Telegram</a> 或<a href="mailto:paulalexeev10@gmail.com">邮件</a>联系。</sub>
+欢迎有意思的项目合作——通过 [Telegram](https://t.me/LV24by) 或[邮件](mailto:paulalexeev10@gmail.com)联系。
