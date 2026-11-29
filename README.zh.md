@@ -113,7 +113,7 @@
 <img src="https://img.shields.io/badge/local--first-16A34A?style=flat-square" alt="local-first">
 </p>
 
-## ## 数据
+## 数据
 
 <p align="center">
   <a href="https://github.com/LevapVeeskela">

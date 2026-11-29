@@ -131,7 +131,7 @@ SEO-панели, диагностика Wi-Fi. Правило во всех р�
 <img src="https://img.shields.io/badge/local--first-16A34A?style=flat-square" alt="local-first">
 </p>
 
-## ## В цифрах
+## В цифрах
 
 <p align="center">
   <a href="https://github.com/LevapVeeskela">
