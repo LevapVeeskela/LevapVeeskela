@@ -14,7 +14,7 @@
 
 我的开源工作大多是**面向 AI 智能体的本地优先、MCP 原生工具**：共享项目记忆、架构即代码、安全审计、SEO 控制台、Wi-Fi 诊断。每个仓库的规则都一样——数据留在你自己的机器上，智能体拿到的是真正的工具，而不是一个聊天窗口。
 
-我也在做 **LV24**——面向白俄罗斯的地图优先城市平台，以及 **Harvest**——一个在所有宿主上运行同一份确定性模拟的浏览器 roguelite。
+我也在做 **LV24**——面向白俄罗斯的地图优先城市平台，以及 **Harvest**——一个跨平台生存 roguelite，同一份确定性模拟运行在网页、移动端和 Steam 桌面版上。
 
 ## 职业路径
 
@@ -77,7 +77,8 @@
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>浏览器优先的生存 roguelite，同一份确定性模拟运行在所有宿主上。</p>
+<p>跨平台生存 roguelite：同一份确定性模拟运行在网页、移动端和 Steam 桌面版上。</p>
+<p><code>Web</code> · <code>Mobile</code> · <code>Steam</code></p>
 </td>
 </tr>
 </table>

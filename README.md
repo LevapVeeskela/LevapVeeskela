@@ -25,7 +25,8 @@ Wi-Fi diagnostics. The rule is the same in every repo — your data stays on you
 machine, and the agent gets real tools instead of a chat window.
 
 I also build **LV24**, a map-first city platform for Belarus, and **Harvest**, a
-browser-first roguelite with one deterministic simulation across every host.
+cross-platform horde-survival roguelite running one deterministic simulation on
+web, mobile and Steam desktop.
 
 ## Career
 
@@ -93,7 +94,8 @@ browser-first roguelite with one deterministic simulation across every host.
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Browser-first horde-survival roguelite with one deterministic simulation across every host.</p>
+<p>Cross-platform horde-survival roguelite: one deterministic simulation on web, mobile and Steam desktop.</p>
+<p><code>Web</code> · <code>Mobile</code> · <code>Steam</code></p>
 </td>
 </tr>
 </table>
