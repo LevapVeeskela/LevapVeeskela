@@ -1,0 +1,150 @@
+<div align="right"><sub><a href="README.md">English</a> &nbsp;·&nbsp; <b>Русский</b> &nbsp;·&nbsp; <a href="README.zh.md">中文</a></sub></div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-dark-ru.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-ru.svg">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-ru.svg" alt="Павел — старший инженер-программист из Минска. Local-first инструменты для людей и AI-агентов." width="100%">
+  </picture>
+</p>
+
+Я **Павел**, старший инженер-программист из Минска. Делаю продукты целиком:
+React и TypeScript на фронте, Go- и .NET-сервисы позади, плюс инфраструктуру,
+которая всё это доставляет.
+
+Большая часть моего открытого кода — **local-first инструменты с MCP для
+AI-агентов**: общая память проектов, архитектура как код, SEO-панели, диагностика
+Wi-Fi. Данные остаются у вас на машине, агент получает реальные инструменты.
+
+Ещё я делаю **LV24** — картографическую городскую платформу для Беларуси, и
+**Harvest** — браузерный roguelite, где одна детерминированная симуляция работает
+на всех хостах.
+
+## Избранное
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
+<p>Общая память проектов для AI-агентов и людей. Local-first Markdown в вашем git-репозитории — без облака и lock-in.</p>
+<p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
+<p>Архитектура как код: Mermaid-схемы, ER-диаграммы по живой схеме БД, сканирование репозитория и мост в draw.io — с синхронизацией в память проектов.</p>
+<p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
+<p>Совет AI-экспертов для OpenCode: параллельное ревью несколькими моделями, MCP-сервер и плагин V2.</p>
+<p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
+<p>Честный кроссплатформенный Wi-Fi-сканер для людей и AI-агентов: macOS CoreWLAN, Linux, Windows, CLI, Flutter и MCP-сервер.</p>
+<p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
+<p>Бесплатный SEO-пульт для людей и агентов: GSC, Яндекс.Вебмастер и Метрика, Bing/IndexNow, CrUX, PSI и отчёты по расписанию.</p>
+<p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LevapVeeskela/tiles-map-downloader">tiles-map-downloader</a></h3>
+<p>Скачивание тайлов карт из Google, Яндекс, OSM или Bing по центру/радиусу или bbox — npm-пакет на TypeScript с CLI.</p>
+<p><code>TypeScript</code> · <code>npm</code> · <code>maps</code></p>
+</td>
+</tr>
+</table>
+
+<sub>Ещё: <a href="https://github.com/LevapVeeskela/cv">cv</a> — браузерный конструктор резюме · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a> — детерминированное торговое ядро с подключаемыми агентами · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
+
+## Продукты
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
+<p>Картографическая городская платформа для Беларуси — новости, афиша, кино, места, курсы валют, сервисы и ассистент на одной карте.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
+<p>Браузерный arena horde-survival roguelite: одна бит-детерминированная симуляция на веб, телефоне, co-op-хостах и в верификаторе реплеев.</p>
+</td>
+</tr>
+</table>
+
+## Стек
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/C%23%2F.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C#/.NET">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+</p>
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
+<img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&amp;logo=mui&amp;logoColor=white" alt="MUI">
+<img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&amp;logo=tauri&amp;logoColor=white" alt="Tauri">
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+</p>
+<p>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS">
+<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="nginx">
+</p>
+<p>
+<img src="https://img.shields.io/badge/MCP-servers-8B5CF6?style=flat-square" alt="MCP servers">
+<img src="https://img.shields.io/badge/OpenCode-plugin-111827?style=flat-square" alt="OpenCode plugin">
+<img src="https://img.shields.io/badge/LLM-agents-0EA5E9?style=flat-square" alt="LLM agents">
+<img src="https://img.shields.io/badge/local--first-16A34A?style=flat-square" alt="local-first">
+</p>
+
+## В цифрах
+
+<p align="center">
+  <a href="https://github.com/LevapVeeskela">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LevapVeeskela&amp;theme=github_dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LevapVeeskela&amp;theme=github">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LevapVeeskela&amp;theme=github" alt="Сводка GitHub: контрибуции, репозитории и активность" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/LevapVeeskela">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=38BDF8&amp;text_color=94A3B8">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=0284C7&amp;text_color=475569">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=0284C7&amp;text_color=475569" alt="Основные языки" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/LevapVeeskela">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=38BDF8&amp;ring=8B5CF6&amp;fire=F59E0B&amp;currStreakNum=F8FAFC&amp;currStreakLabel=38BDF8&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=64748B">
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0284C7&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=64748B">
+      <img src="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0284C7&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=64748B" alt="Серия контрибуций" width="49%">
+    </picture>
+  </a>
+</p>
+
+## Контакты
+
+<p>
+<a href="https://lv24.by"><img src="https://img.shields.io/badge/lv24.by-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="lv24.by"></a>
+<a href="https://harvest.lv24.by"><img src="https://img.shields.io/badge/harvest.lv24.by-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="harvest.lv24.by"></a>
+<a href="https://www.linkedin.com/in/veeskela/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/levap_veeskela/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+<a href="https://t.me/LV24by"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></a>
+<a href="mailto:paulalexeev10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+</p>
+
+<sub>Открыт к интересным проектам — напишите в <a href="https://t.me/LV24by">Telegram</a> или на <a href="mailto:paulalexeev10@gmail.com">почту</a>.</sub>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Paul, senior software engineer in Minsk. Local-first software for people and AI agents.">
+  <title>Paul, senior software engineer in Minsk. Local-first software for people and AI agents.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#0284C7" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#0B1220" opacity="0.07"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="76"/>
+    </filter>
+    <filter id="glow" x="-40%" y="-400%" width="180%" height="900%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="320"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <ellipse cx="-40" cy="30" rx="540" ry="300" fill="#0284C7" opacity="0.14" filter="url(#blur)"/>
+    <ellipse cx="1130" cy="370" rx="540" ry="310" fill="#7C3AED" opacity="0.14" filter="url(#blur)"/>
+    <ellipse cx="700" cy="390" rx="280" ry="150" fill="#D97706" opacity="0.08" filter="url(#blur)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+
+    <path d="M-20 272 C 170 238, 300 302, 470 274 S 760 222, 930 252 S 1180 302, 1300 264"
+          fill="none" stroke="url(#line)" stroke-width="1.5"/>
+    <path d="M-20 272 C 170 238, 300 302, 470 274 S 760 222, 930 252 S 1180 302, 1300 264"
+          fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round"
+          stroke-dasharray="150 1400" opacity="0.5" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" from="0" to="-1550" dur="12s" repeatCount="indefinite"/>
+    </path>
+
+    <g opacity="1">
+      <circle cx="1010" cy="160" r="9" fill="url(#accent)"/>
+      <path d="M1048.2 111.1 A 62 62 0 0 1 1048.2 208.9" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1071.6 81.2 A 100 100 0 0 1 1071.6 238.8" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+      <path d="M1095.0 51.3 A 138 138 0 0 1 1095.0 268.7" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" opacity="0.42"/>
+    </g>
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <text x="80" y="98" font-size="15" font-weight="600" letter-spacing="3.2" fill="#0284C7">SENIOR SOFTWARE ENGINEER · MINSK</text>
+    <text x="78" y="180" font-size="78" font-weight="700" letter-spacing="-1" fill="#0B1220">Paul</text>
+    <text x="276" y="180" font-size="19" fill="#475569">@LevapVeeskela</text>
+    <text x="80" y="238" font-size="24" fill="#475569">Local-first software for people and AI agents.</text>
+    <rect x="80" y="286" width="520" height="1" fill="url(#rule)"/>
+  </g>
+</svg>
