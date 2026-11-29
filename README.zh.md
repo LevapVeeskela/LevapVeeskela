@@ -48,10 +48,10 @@
 
 ## 线上产品
 
-- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="middle">——以地图为核心的白俄罗斯城市平台：新闻、活动、电影、地点、汇率和各类服务，都在一张地图上。\
+- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="absmiddle">——以地图为核心的白俄罗斯城市平台：新闻、活动、电影、地点、汇率和各类服务，都在一张地图上。\
   `Web` · `Flutter` · `API`
 
-- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="middle">——跨平台怪潮生存 Roguelite：同一套确定性模拟运行在网页、移动端和 Steam 桌面版上。\
+- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="absmiddle">——跨平台怪潮生存 Roguelite：同一套确定性模拟运行在网页、移动端和 Steam 桌面版上。\
   `Web` · `Mobile` · `Steam`
 
 ## 职业路径
@@ -74,20 +74,8 @@
 ## 数据
 
 <div align="center">
-<a href="https://github.com/LevapVeeskela?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=38BDF8&amp;text_color=94A3B8&amp;locale=cn">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=0369A1&amp;text_color=475569&amp;locale=cn">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=0369A1&amp;text_color=475569&amp;locale=cn" alt="GitHub 公开仓库中使用最多的语言" width="320">
-  </picture>
-</a>
-<a href="https://github.com/LevapVeeskela">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=38BDF8&amp;ring=8B5CF6&amp;fire=F59E0B&amp;currStreakNum=F8FAFC&amp;currStreakLabel=38BDF8&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;locale=zh_Hans">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0369A1&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=475569&amp;locale=zh_Hans">
-    <img src="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0369A1&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=475569&amp;locale=zh_Hans" alt="GitHub 贡献：总数、当前连续天数和最长连续天数" width="480">
-  </picture>
-</a>
+<a href="https://github.com/LevapVeeskela?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=38BDF8&amp;text_color=94A3B8&amp;locale=cn"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=0369A1&amp;text_color=475569&amp;locale=cn"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=0369A1&amp;text_color=475569&amp;locale=cn" alt="GitHub 公开仓库中使用最多的语言" width="320"></picture></a>
+<a href="https://github.com/LevapVeeskela"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=38BDF8&amp;ring=8B5CF6&amp;fire=F59E0B&amp;currStreakNum=F8FAFC&amp;currStreakLabel=38BDF8&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;locale=zh_Hans"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0369A1&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=475569&amp;locale=zh_Hans"><img src="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0369A1&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=475569&amp;locale=zh_Hans" alt="GitHub 贡献：总数、当前连续天数和最长连续天数" width="480"></picture></a>
 </div>
 <div align="center"><sub>语言占比仅统计公开仓库。</sub></div>
 
