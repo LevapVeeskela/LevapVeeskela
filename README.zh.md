@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[开⁠源⁠项⁠目](#精选项目) &nbsp;·&nbsp; [LV24 与 Harvest](#线上产品) &nbsp;·&nbsp; [职⁠业⁠路⁠径](#职业路径) &nbsp;·&nbsp; [联⁠系](#联系)
+[开⁠源⁠项⁠目](#user-content-精选项目) &nbsp;·&nbsp; [LV24 与 Harvest](#user-content-线上产品) &nbsp;·&nbsp; [职⁠业⁠路⁠径](#user-content-职业路径) &nbsp;·&nbsp; [联⁠系](#user-content-联系)
 
 </div>
 

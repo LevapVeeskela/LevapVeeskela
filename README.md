@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[Open source](#featured-work) &nbsp;·&nbsp; [LV24 &amp; Harvest](#live-products) &nbsp;·&nbsp; [Career](#career) &nbsp;·&nbsp; [Contact](#contact)
+[Open source](#user-content-featured-work) &nbsp;·&nbsp; [LV24 &amp; Harvest](#user-content-live-products) &nbsp;·&nbsp; [Career](#user-content-career) &nbsp;·&nbsp; [Contact](#user-content-contact)
 
 </div>
 

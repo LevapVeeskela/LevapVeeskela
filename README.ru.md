@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[Open source](#избранное) &nbsp;·&nbsp; [LV24 и Harvest](#продукты) &nbsp;·&nbsp; [Карьера](#карьера) &nbsp;·&nbsp; [Контакты](#контакты)
+[Open source](#user-content-избранное) &nbsp;·&nbsp; [LV24 и Harvest](#user-content-продукты) &nbsp;·&nbsp; [Карьера](#user-content-карьера) &nbsp;·&nbsp; [Контакты](#user-content-контакты)
 
 </div>
 
