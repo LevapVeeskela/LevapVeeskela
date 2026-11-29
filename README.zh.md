@@ -74,6 +74,7 @@
 <td width="50%" valign="top">
 <h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
 <p>面向白俄罗斯的地图优先城市平台：新闻、演出、电影、地点、汇率与服务，全部在一张地图上。</p>
+<p><code>Web</code> · <code>Flutter</code> · <code>API</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>

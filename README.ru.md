@@ -92,6 +92,7 @@ SEO-панели, диагностика Wi-Fi. Правило во всех р�
 <td width="50%" valign="top">
 <h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
 <p>Картографическая городская платформа для Беларуси: новости, афиша, кино, места, валюты и сервисы на одной карте.</p>
+<p><code>Web</code> · <code>Flutter</code> · <code>API</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>

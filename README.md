@@ -91,6 +91,7 @@ web, mobile and Steam desktop.
 <td width="50%" valign="top">
 <h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
 <p>Map-first city platform for Belarus: news, afisha, cinema, places, FX and services on one map.</p>
+<p><code>Web</code> · <code>Flutter</code> · <code>API</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
