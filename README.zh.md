@@ -8,7 +8,11 @@
   </picture>
 </p>
 
-<div align="center"><a href="#精选项目">开源项目</a> &nbsp;·&nbsp; <a href="#线上产品">LV24 与 Harvest</a> &nbsp;·&nbsp; <a href="#职业路径">职业路径</a> &nbsp;·&nbsp; <a href="#联系">联系</a></div>
+<div align="center">
+
+[开⁠源⁠项⁠目](#精选项目) &nbsp;·&nbsp; [LV24 与 Harvest](#线上产品) &nbsp;·&nbsp; [职⁠业⁠路⁠径](#职业路径) &nbsp;·&nbsp; [联⁠系](#联系)
+
+</div>
 
 我是 **Paul**，常驻明斯克的高级软件工程师，在产品公司工作了 9 年。工作中，前端是 React 和 TypeScript，后端是 Go 和 .NET 服务；做自己的产品时，则选用最适合问题的工具。我仍然亲自设计数据模型、发布版本、评审 pull request，并参与值班。
 
@@ -40,32 +44,32 @@
 - [lv24-vending-machine](https://github.com/LevapVeeskela/lv24-vending-machine)——支持可插拔智能体的确定性交易内核
 - [homebrew-tap](https://github.com/LevapVeeskela/homebrew-tap) · [scoop-bucket](https://github.com/LevapVeeskela/scoop-bucket)——LV24 应用的 Homebrew 和 Scoop 安装源
 
-**闭源开发：** 另有 13 个项目正在积极开发中，包括身份认证服务（IdP）、Rust 运行时、基于本地 LLM 的代码编辑器等。部分项目日后可能开源。
+**闭源开发**：另有 13 个项目正在积极开发中，包括身份认证服务（IdP）、Rust 运行时、基于本地 LLM 的代码编辑器等。部分项目日后可能开源。
 
 ## 线上产品
 
-- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18">——以地图为核心的白俄罗斯城市平台：新闻、活动、电影、地点、汇率和各类服务，都在一张地图上。\
+- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="middle">——以地图为核心的白俄罗斯城市平台：新闻、活动、电影、地点、汇率和各类服务，都在一张地图上。\
   `Web` · `Flutter` · `API`
 
-- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18">——跨平台怪潮生存 Roguelite：同一套确定性模拟运行在网页、移动端和 Steam 桌面版上。\
+- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="middle">——跨平台怪潮生存 Roguelite：同一套确定性模拟运行在网页、移动端和 Steam 桌面版上。\
   `Web` · `Mobile` · `Steam`
 
 ## 职业路径
 
 | 时间 | 经历 |
 | --- | --- |
-| 2017⁠–⁠2021 | **全栈开发工程师。** 后端使用 C#/.NET，前端使用 Angular、Vue 和 React。 |
+| 2017⁠–⁠2021 | **全栈开发工程师**。后端使用 C#/.NET，前端使用 Angular、Vue 和 React。 |
 | 2021 | **开发负责人**，带领小团队把单体应用重写为微服务。 |
-| 2021⁠–⁠2022 | **前端团队负责人。** 同时推进三个产品，全部上线。 |
+| 2021⁠–⁠2022 | **前端团队负责人**。同时推进三个产品，全部上线。 |
 | 2022 至今 | **高级软件工程师**，就职于明斯克的产品团队：架构设计、代码评审、技术面试。 |
 
 2017 年以来一直在产品公司工作。
 
 ## 技术栈
 
-- **语言：** `TypeScript` `Go` `Python` `C#` `Rust` `Dart`
-- **应用与服务：** `React` `Flutter` `Tauri` `NestJS` `ASP.NET Core`
-- **数据与智能体：** `PostgreSQL` `SQLite` `Docker` `MCP`
+- **语言**：`TypeScript` `Go` `Python` `C#` `Rust` `Dart`
+- **应用与服务**：`React` `Flutter` `Tauri` `NestJS` `ASP.NET Core`
+- **数据与智能体**：`PostgreSQL` `SQLite` `Docker` `MCP`
 
 ## 数据
 

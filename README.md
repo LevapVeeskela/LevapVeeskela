@@ -8,7 +8,11 @@
   </picture>
 </p>
 
-<div align="center"><a href="#featured-work">Open source</a> &nbsp;·&nbsp; <a href="#live-products">LV24 &amp; Harvest</a> &nbsp;·&nbsp; <a href="#career">Career</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></div>
+<div align="center">
+
+[Open source](#featured-work) &nbsp;·&nbsp; [LV24 &amp; Harvest](#live-products) &nbsp;·&nbsp; [Career](#career) &nbsp;·&nbsp; [Contact](#contact)
+
+</div>
 
 I'm **Paul**, a senior software engineer in Minsk with 9 years in product companies. At work that means React and TypeScript on the front, Go and .NET services behind them; in my own products, whatever the problem needs. I'm still the person who designs the data model, cuts the release, reviews the pull request and takes a turn on call.
 
@@ -44,10 +48,10 @@ My open-source work is mostly **local-first, MCP-native tooling for AI agents**.
 
 ## Live products
 
-- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Map-first city platform for Belarus: news, events, cinema, places, exchange rates and services on one map.\
+- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="middle"> — Map-first city platform for Belarus: news, events, cinema, places, exchange rates and services on one map.\
   `Web` · `Flutter` · `API`
 
-- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Cross-platform horde-survival roguelite: one deterministic simulation on web, mobile and Steam desktop.\
+- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="middle"> — Cross-platform horde-survival roguelite: one deterministic simulation on web, mobile and Steam desktop.\
   `Web` · `Mobile` · `Steam`
 
 ## Career
