@@ -65,7 +65,7 @@
 
 <sub>其他：<a href="https://github.com/LevapVeeskela/cv">cv</a>——纯浏览器简历生成器 · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a>——带可插拔智能体的确定性交易内核 · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
 
-**闭源开发：** 另有 13 个产品在积极开发中——身份提供商、Rust 运行时、本地 LLM 代码编辑器等等。部分产品准备就绪后会开源。
+**闭源开发：** 另有 13 个项目在积极开发中——身份提供商、Rust 运行时、本地 LLM 代码编辑器等等。部分项目之后可能会开源。
 
 ## 线上产品
 

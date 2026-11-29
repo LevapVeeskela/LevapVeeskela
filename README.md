@@ -81,7 +81,7 @@ browser-first roguelite with one deterministic simulation across every host.
 
 <sub>Also: <a href="https://github.com/LevapVeeskela/cv">cv</a> — browser-only CV builder · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a> — deterministic trading core with pluggable agents · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
 
-**Behind closed doors:** 13 more products are in active development — an identity provider, a Rust runtime, a local-LLM code editor and more. Some will be open-sourced when they're ready.
+**Behind closed doors:** 13 more projects are in active development — an identity provider, a Rust runtime, a local-LLM code editor and more. Some may be open-sourced later.
 
 ## Live products
 

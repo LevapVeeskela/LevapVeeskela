@@ -82,7 +82,7 @@ SEO-панели, диагностика Wi-Fi. Правило во всех р�
 
 <sub>Ещё: <a href="https://github.com/LevapVeeskela/cv">cv</a> — браузерный конструктор резюме · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a> — детерминированное торговое ядро с подключаемыми агентами · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
 
-**За закрытыми дверями:** ещё 13 продуктов в активной разработке — identity-провайдер, Rust-рантайм, редактор кода с локальными LLM и не только. Часть открою, когда будет готова.
+**За закрытыми дверями:** ещё 13 проектов в активной разработке — identity-провайдер, Rust-рантайм, редактор кода с локальными LLM и не только. Часть, возможно, открою позже.
 
 ## Продукты
 
