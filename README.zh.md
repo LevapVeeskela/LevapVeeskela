@@ -24,65 +24,39 @@
 
 ## 精选项目
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
-<p>面向 AI 编程智能体与人类的本地优先项目记忆。Markdown 存放在你自己的 git 仓库。</p>
-<p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
-<p>架构即代码：Mermaid、实时 ER 图、仓库扫描与 draw.io 桥接。</p>
-<p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
-<p>OpenCode 的 AI 专家委员会：多模型评审、MCP 服务器与插件。</p>
-<p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
-<p>面向人与 AI 智能体的跨平台 Wi-Fi 扫描器：CLI、Flutter 与 MCP。</p>
-<p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
-<p>免费优先的 SEO 控制台：GSC、Yandex、Bing、CrUX、PSI 与定时报告。</p>
-<p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-vigil">lv24-vigil</a></h3>
-<p>本地优先的安全审计器与 MCP 服务器，运行在你自己的模型上。</p>
-<p><code>Go</code> · <code>MCP</code> · <code>security</code></p>
-</td>
-</tr>
-</table>
+- **[lv24-brain](https://github.com/LevapVeeskela/lv24-brain)**——面向 AI 编程智能体与开发者的项目记忆：下一次会话从上次停下的地方继续。数据是你自己 git 仓库里的 Markdown。\
+  `Go` · `MCP` · `CLI` · [文档](https://brain.lv24.by) · [PyPI](https://pypi.org/project/lv24-brain/)
 
-<sub>其他：<a href="https://github.com/LevapVeeskela/cv">cv</a>——纯浏览器简历生成器 · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a>——带可插拔智能体的确定性交易内核 · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
+- **[lv24-vigil](https://github.com/LevapVeeskela/lv24-vigil)**——本地优先的安全审计工具：先运行确定性规则，需要时再用你自己的模型分析结果。\
+  `Go` · `MCP` · `security` · [PyPI](https://pypi.org/project/lv24-vigil/) · [GitHub Action](https://github.com/marketplace/actions/vigil-security-scan)
 
-**闭源开发：** 另有 13 个项目在积极开发中——身份提供商、Rust 运行时、本地 LLM 代码编辑器等等。部分项目之后可能会开源。
+- **[lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium)**——OpenCode 的 AI 专家委员会：多个模型并行评审，再由主席模型汇总成一份计划。\
+  `TypeScript` · `OpenCode` · `MCP`
+
+- **[lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer)**——以免费数据源为主的 SEO 控制中心：Search Console、Yandex、Bing、CrUX 和 PSI，并定时发送邮件报告。\
+  `Python` · `MCP` · `CLI` · [文档](https://seo.lv24.by) · [PyPI](https://pypi.org/project/lv24-seo/)
+
+- **[lv24-Wifi-Explorer](https://github.com/LevapVeeskela/lv24-Wifi-Explorer)**——面向用户与 AI 智能体的 Wi-Fi 扫描工具：桌面应用、Flutter 客户端、CLI 和 MCP 服务器。\
+  `TypeScript` · `Flutter` · `MCP` · [发行版](https://github.com/LevapVeeskela/lv24-Wifi-Explorer/releases)
+
+- **[lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram)**——通过 MCP 实现架构即代码：Mermaid、基于实时 PostgreSQL 结构的 ER 图、仓库扫描和 draw.io 桥接。\
+  `TypeScript` · `MCP` · `draw.io`
+
+**其他公开项目：**
+
+- [cv](https://github.com/LevapVeeskela/cv)——完全在浏览器中运行的简历生成器
+- [lv24-vending-machine](https://github.com/LevapVeeskela/lv24-vending-machine)——支持可插拔智能体的确定性交易内核
+- [homebrew-tap](https://github.com/LevapVeeskela/homebrew-tap) · [scoop-bucket](https://github.com/LevapVeeskela/scoop-bucket)——LV24 应用的 Homebrew 和 Scoop 安装源
+
+**闭源开发：** 另有 13 个项目正在积极开发中，包括身份认证服务（IdP）、Rust 运行时、基于本地 LLM 的代码编辑器等。部分项目日后可能开源。
 
 ## 线上产品
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>面向白俄罗斯的地图优先城市平台：新闻、演出、电影、地点、汇率与服务，全部在一张地图上。</p>
-<p><code>Web</code> · <code>Flutter</code> · <code>API</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>跨平台生存 roguelite：同一份确定性模拟运行在网页、移动端和 Steam 桌面版上。</p>
-<p><code>Web</code> · <code>Mobile</code> · <code>Steam</code></p>
-</td>
-</tr>
-</table>
+- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18">——以地图为核心的白俄罗斯城市平台：新闻、活动、电影、地点、汇率和各类服务，都在一张地图上。\
+  `Web` · `Flutter` · `API`
+
+- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18">——跨平台怪潮生存 Roguelite：同一套确定性模拟运行在网页、移动端和 Steam 桌面版上。\
+  `Web` · `Mobile` · `Steam`
 
 ## 技术栈
 

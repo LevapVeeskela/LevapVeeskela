@@ -42,65 +42,39 @@ SEO-панели, диагностика Wi-Fi. Правило во всех р�
 
 ## Избранное
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
-<p>Local-first память проектов для AI-агентов и людей. Markdown в вашем git-репозитории.</p>
-<p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
-<p>Архитектура как код: Mermaid, ER по живой схеме БД, сканирование репозитория и draw.io.</p>
-<p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
-<p>Совет AI-экспертов для OpenCode: ревью несколькими моделями, MCP-сервер и плагин.</p>
-<p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
-<p>Кроссплатформенный Wi-Fi-сканер для людей и AI-агентов: CLI, Flutter и MCP.</p>
-<p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
-<p>Бесплатный SEO-пульт: GSC, Яндекс, Bing, CrUX, PSI и отчёты по расписанию.</p>
-<p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-vigil">lv24-vigil</a></h3>
-<p>Local-first аудитор безопасности и MCP-сервер, работающий на вашей модели.</p>
-<p><code>Go</code> · <code>MCP</code> · <code>security</code></p>
-</td>
-</tr>
-</table>
+- **[lv24-brain](https://github.com/LevapVeeskela/lv24-brain)** — Память проектов для AI-агентов и людей: следующая сессия начинается там, где закончилась прошлая. Markdown в вашем git-репозитории.\
+  `Go` · `MCP` · `CLI` · [документация](https://brain.lv24.by) · [PyPI](https://pypi.org/project/lv24-brain/)
 
-<sub>Ещё: <a href="https://github.com/LevapVeeskela/cv">cv</a> — браузерный конструктор резюме · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a> — детерминированное торговое ядро с подключаемыми агентами · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
+- **[lv24-vigil](https://github.com/LevapVeeskela/lv24-vigil)** — Local-first аудит безопасности: сначала детерминированные правила, затем по желанию разбор находок на вашей модели.\
+  `Go` · `MCP` · `security` · [PyPI](https://pypi.org/project/lv24-vigil/) · [GitHub Action](https://github.com/marketplace/actions/vigil-security-scan)
+
+- **[lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium)** — Совет AI-экспертов для OpenCode: несколько моделей проверяют параллельно, модель-председатель сводит всё в один план.\
+  `TypeScript` · `OpenCode` · `MCP`
+
+- **[lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer)** — SEO-панель на бесплатных источниках: Search Console, Яндекс, Bing, CrUX и PSI плюс отчёты на почту по расписанию.\
+  `Python` · `MCP` · `CLI` · [документация](https://seo.lv24.by) · [PyPI](https://pypi.org/project/lv24-seo/)
+
+- **[lv24-Wifi-Explorer](https://github.com/LevapVeeskela/lv24-Wifi-Explorer)** — Сканер Wi-Fi для людей и AI-агентов: десктопное приложение, Flutter-клиент, CLI и MCP-сервер.\
+  `TypeScript` · `Flutter` · `MCP` · [релизы](https://github.com/LevapVeeskela/lv24-Wifi-Explorer/releases)
+
+- **[lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram)** — Архитектура как код через MCP: Mermaid, ER-диаграммы по живой схеме PostgreSQL, сканирование репозитория и мост в draw.io.\
+  `TypeScript` · `MCP` · `draw.io`
+
+**Ещё в открытом доступе:**
+
+- [cv](https://github.com/LevapVeeskela/cv) — конструктор резюме, который работает целиком в браузере
+- [lv24-vending-machine](https://github.com/LevapVeeskela/lv24-vending-machine) — детерминированное торговое ядро с подключаемыми агентами
+- [homebrew-tap](https://github.com/LevapVeeskela/homebrew-tap) · [scoop-bucket](https://github.com/LevapVeeskela/scoop-bucket) — пакеты приложений LV24 для Homebrew и Scoop
 
 **За закрытыми дверями:** ещё 13 проектов в активной разработке — identity-провайдер, Rust-рантайм, редактор кода с локальными LLM и не только. Часть, возможно, открою позже.
 
 ## Продукты
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Картографическая городская платформа для Беларуси: новости, афиша, кино, места, валюты и сервисы на одной карте.</p>
-<p><code>Web</code> · <code>Flutter</code> · <code>API</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Кроссплатформенный horde-survival roguelite: одна детерминированная симуляция в вебе, на мобильных и в Steam-версии для десктопа.</p>
-<p><code>Web</code> · <code>Mobile</code> · <code>Steam</code></p>
-</td>
-</tr>
-</table>
+- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Городская платформа для Беларуси: новости, афиша, кино, места, курсы валют и сервисы на одной карте.\
+  `Web` · `Flutter` · `API`
+
+- **[Harvest](https://harvest.lv24.by)** («Жатва») <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Кроссплатформенный roguelite на выживание против орд: одна детерминированная симуляция в вебе, на мобильных и в Steam-версии для десктопа.\
+  `Web` · `Mobile` · `Steam`
 
 ## Стек
 

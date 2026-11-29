@@ -41,65 +41,39 @@ web, mobile and Steam desktop.
 
 ## Featured work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-brain">lv24-brain</a></h3>
-<p>Local-first project memory for AI coding agents and humans. Markdown in your own git repo.</p>
-<p><code>Go</code> · <code>MCP</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-diagram">lv24-diagram</a></h3>
-<p>Architecture as code: Mermaid, live ER diagrams, repo scans and a draw.io bridge.</p>
-<p><code>TypeScript</code> · <code>MCP</code> · <code>draw.io</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-opencode-consilium">lv24-opencode-consilium</a> <a href="https://github.com/LevapVeeskela/lv24-opencode-consilium"><img src="https://img.shields.io/github/stars/LevapVeeskela/lv24-opencode-consilium?style=flat-square&amp;label=stars&amp;color=8B5CF6" alt="stars" height="18"></a></h3>
-<p>A council of AI experts for OpenCode: multi-model review, MCP server and plugin.</p>
-<p><code>TypeScript</code> · <code>OpenCode</code> · <code>LLM</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-Wifi-Explorer">lv24-Wifi-Explorer</a></h3>
-<p>Cross-platform Wi-Fi scanner for people and AI agents — CLI, Flutter and MCP.</p>
-<p><code>TypeScript</code> · <code>Flutter</code> · <code>MCP</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-seo-optimizer">lv24-seo-optimizer</a></h3>
-<p>Free-first SEO control plane: GSC, Yandex, Bing, CrUX, PSI and scheduled reports.</p>
-<p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/lv24-vigil">lv24-vigil</a></h3>
-<p>Local-first security auditor and MCP server that runs on your own model.</p>
-<p><code>Go</code> · <code>MCP</code> · <code>security</code></p>
-</td>
-</tr>
-</table>
+- **[lv24-brain](https://github.com/LevapVeeskela/lv24-brain)** — Project memory for AI coding agents and humans: the next session starts where the last one stopped. Markdown in your own git repo.\
+  `Go` · `MCP` · `CLI` · [docs](https://brain.lv24.by) · [PyPI](https://pypi.org/project/lv24-brain/)
 
-<sub>Also: <a href="https://github.com/LevapVeeskela/cv">cv</a> — browser-only CV builder · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a> — deterministic trading core with pluggable agents · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
+- **[lv24-vigil](https://github.com/LevapVeeskela/lv24-vigil)** — Local-first security auditor: deterministic rules first, then optional AI triage on your own model.\
+  `Go` · `MCP` · `security` · [PyPI](https://pypi.org/project/lv24-vigil/) · [GitHub Action](https://github.com/marketplace/actions/vigil-security-scan)
+
+- **[lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium)** — A council of AI experts for OpenCode: several models review in parallel, a chair model merges one plan.\
+  `TypeScript` · `OpenCode` · `MCP`
+
+- **[lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer)** — Free-first SEO control plane: Search Console, Yandex, Bing, CrUX and PSI, with scheduled email reports.\
+  `Python` · `MCP` · `CLI` · [docs](https://seo.lv24.by) · [PyPI](https://pypi.org/project/lv24-seo/)
+
+- **[lv24-Wifi-Explorer](https://github.com/LevapVeeskela/lv24-Wifi-Explorer)** — Wi-Fi scanner for people and AI agents: desktop and Flutter apps, a CLI and an MCP server.\
+  `TypeScript` · `Flutter` · `MCP` · [releases](https://github.com/LevapVeeskela/lv24-Wifi-Explorer/releases)
+
+- **[lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram)** — Architecture as code over MCP: Mermaid, ER diagrams from a live PostgreSQL schema, repo scans and a draw.io bridge.\
+  `TypeScript` · `MCP` · `draw.io`
+
+**Also public:**
+
+- [cv](https://github.com/LevapVeeskela/cv) — CV builder that runs entirely in the browser
+- [lv24-vending-machine](https://github.com/LevapVeeskela/lv24-vending-machine) — deterministic trading core with pluggable agents
+- [homebrew-tap](https://github.com/LevapVeeskela/homebrew-tap) · [scoop-bucket](https://github.com/LevapVeeskela/scoop-bucket) — Homebrew and Scoop packages for LV24 apps
 
 **Behind closed doors:** 13 more projects are in active development — an identity provider, a Rust runtime, a local-LLM code editor and more. Some may be open-sourced later.
 
 ## Live products
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://lv24.by">LV24</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Map-first city platform for Belarus: news, afisha, cinema, places, FX and services on one map.</p>
-<p><code>Web</code> · <code>Flutter</code> · <code>API</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://harvest.lv24.by">Harvest</a> <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"></h3>
-<p>Cross-platform horde-survival roguelite: one deterministic simulation on web, mobile and Steam desktop.</p>
-<p><code>Web</code> · <code>Mobile</code> · <code>Steam</code></p>
-</td>
-</tr>
-</table>
+- **[LV24](https://lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Map-first city platform for Belarus: news, events, cinema, places, exchange rates and services on one map.\
+  `Web` · `Flutter` · `API`
+
+- **[Harvest](https://harvest.lv24.by)** <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18"> — Cross-platform horde-survival roguelite: one deterministic simulation on web, mobile and Steam desktop.\
+  `Web` · `Mobile` · `Steam`
 
 ## Stack
 
