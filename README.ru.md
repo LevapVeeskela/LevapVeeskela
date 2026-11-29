@@ -107,7 +107,7 @@ Wi-Fi. Данные остаются у вас на машине, агент п�
 <img src="https://img.shields.io/badge/local--first-16A34A?style=flat-square" alt="local-first">
 </p>
 
-## В цифрах
+## ## В цифрах
 
 <p align="center">
   <a href="https://github.com/LevapVeeskela">
@@ -119,22 +119,28 @@ Wi-Fi. Данные остаются у вас на машине, агент п�
   </a>
 </p>
 
-<p align="center">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
   <a href="https://github.com/LevapVeeskela">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=38BDF8&amp;text_color=94A3B8">
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=0284C7&amp;text_color=475569">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=0284C7&amp;text_color=475569" alt="Основные языки" width="49%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;title_color=0284C7&amp;text_color=475569" alt="Основные языки" width="100%">
     </picture>
   </a>
+</td>
+<td width="50%" align="center" valign="top">
   <a href="https://github.com/LevapVeeskela">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=38BDF8&amp;ring=8B5CF6&amp;fire=F59E0B&amp;currStreakNum=F8FAFC&amp;currStreakLabel=38BDF8&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=64748B">
       <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0284C7&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=64748B">
-      <img src="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0284C7&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=64748B" alt="Серия контрибуций" width="49%">
+      <img src="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0284C7&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=64748B" alt="Серия контрибуций" width="100%">
     </picture>
   </a>
-</p>
+</td>
+</tr>
+</table>
 
 ## Контакты
 
