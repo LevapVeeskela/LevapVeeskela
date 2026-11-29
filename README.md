@@ -63,32 +63,9 @@ Every role since 2017 has been inside a product company.
 
 ## Stack
 
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/C%23%2F.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C#/.NET">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
-<img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&amp;logo=mui&amp;logoColor=white" alt="MUI">
-<img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&amp;logo=tauri&amp;logoColor=white" alt="Tauri">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
-</p>
-<p>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS">
-<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="nginx">
-</p>
-<p>
-<img src="https://img.shields.io/badge/MCP-servers-8B5CF6?style=flat-square" alt="MCP servers">
-<img src="https://img.shields.io/badge/OpenCode-plugin-111827?style=flat-square" alt="OpenCode plugin">
-<img src="https://img.shields.io/badge/LLM-agents-0EA5E9?style=flat-square" alt="LLM agents">
-<img src="https://img.shields.io/badge/local--first-16A34A?style=flat-square" alt="local-first">
-</p>
+- **Languages:** `TypeScript` `Go` `Python` `C#` `Rust` `Dart`
+- **Apps and services:** `React` `Flutter` `Tauri` `NestJS` `ASP.NET Core`
+- **Data and agents:** `PostgreSQL` `SQLite` `Docker` `MCP`
 
 ## By the numbers
 
