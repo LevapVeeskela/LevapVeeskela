@@ -8,11 +8,19 @@
   </picture>
 </p>
 
-我是 **Paul**，常驻明斯克的高级软件工程师。我做完整的产品：前端 React 与 TypeScript，后端 Go 与 .NET 服务，以及把它们交付上线的基础设施。
+我叫 **Paul**，常驻明斯克的高级软件工程师，在产品公司工作了 9 年。2017 年以全栈开发者起步，2021 年带一个小团队完成单体到微服务的重写，随后同时负责三个产品的前端。自 2022 年起，我在明斯克的产品团队担任一线高级工程师。
 
-我的开源工作大多是**面向 AI 智能体的本地优先、MCP 原生工具**：共享项目记忆、架构即代码、SEO 控制台、Wi-Fi 诊断。数据留在你自己的机器上，智能体拿到的是真正的工具。
+工作中，前端是 React 与 TypeScript，后端是 Go 与 .NET 服务；在自己的产品里，则用最适合问题的工具。我仍然亲自设计数据模型、发布版本、评审 pull request，并参与值班。
 
-我也在做 **LV24**——面向白俄罗斯的地图优先城市平台，以及 **Harvest**——一个在所有宿主上运行同一份逐位确定性模拟的浏览器 roguelite。
+我的开源工作大多是**面向 AI 智能体的本地优先、MCP 原生工具**：共享项目记忆、架构即代码、安全审计、SEO 控制台、Wi-Fi 诊断。每个仓库的规则都一样——数据留在你自己的机器上，智能体拿到的是真正的工具，而不是一个聊天窗口。
+
+我也在做 **LV24**——面向白俄罗斯的地图优先城市平台，以及 **Harvest**——一个在所有宿主上运行同一份确定性模拟的浏览器 roguelite。
+
+## 职业路径
+
+- **只待过产品公司。** 从 2017 年起的每一段经历都在产品团队内部，没有外包或人力外派。同一批人对想法、代码和结果负责。
+- **全栈 → 负责人 → 高级工程师。** 从全栈开发者，到小团队负责人和同时负责三个产品的前端负责人，再到如今对架构、评审与交付负责的一线高级工程师。
+- **仍在写代码。** 写代码、做评审、发版本，并为它们值班。我也做过技术面试，知道维护代码的真实成本。
 
 ## 精选项目
 
@@ -48,14 +56,16 @@
 <p><code>Python</code> · <code>MCP</code> · <code>CLI</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/LevapVeeskela/tiles-map-downloader">tiles-map-downloader</a></h3>
-<p>按半径或 bbox 从 Google、Yandex、OSM 或 Bing 下载地图瓦片——npm + CLI。</p>
-<p><code>TypeScript</code> · <code>npm</code> · <code>maps</code></p>
+<h3><a href="https://github.com/LevapVeeskela/lv24-vigil">lv24-vigil</a></h3>
+<p>本地优先的安全审计器与 MCP 服务器，运行在你自己的模型上。</p>
+<p><code>Go</code> · <code>MCP</code> · <code>security</code></p>
 </td>
 </tr>
 </table>
 
 <sub>其他：<a href="https://github.com/LevapVeeskela/cv">cv</a>——纯浏览器简历生成器 · <a href="https://github.com/LevapVeeskela/lv24-vending-machine">lv24-vending-machine</a>——带可插拔智能体的确定性交易内核 · <a href="https://github.com/LevapVeeskela/homebrew-tap">homebrew-tap</a> · <a href="https://github.com/LevapVeeskela/scoop-bucket">scoop-bucket</a></sub>
+
+**闭源开发：** 另有 13 个产品在积极开发中——身份提供商、Rust 运行时、本地 LLM 代码编辑器等等。部分产品准备就绪后会开源。
 
 ## 线上产品
 
