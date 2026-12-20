@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="700" viewBox="0 0 640 700" lang="ru" role="img" aria-labelledby="title desc">
+<title id="title">Экосистема LV24</title>
+<desc id="desc">LV24 Brain — Решения команды и история проекта. LV24 Diagram — Диаграммы архитектуры и схемы баз данных. LV24 Desktop Commander — Вы задаёте права ИИ для выбранных папок. lv24-opencode-consilium — Модели независимо оценивают предложение. LV24 Vigil — Локальная проверка безопасности кода. Разбор с ИИ по запросу. LV24 Forge — Закрытая ИИ-лаборатория. Изучаем архитектуру локальных моделей.</desc>
+<g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, 'Liberation Sans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<rect x="1" y="1" width="638" height="698" rx="22" fill="#101C2B" stroke="#263F55" stroke-width="2"/>
+<text x="30" y="48" font-size="30" font-weight="700" fill="#F3F8FF">Экосистема LV24</text>
+<g transform="translate(559 30)" aria-hidden="true">
+<g transform="translate(-43 -7)">
+<path d="M-15 0L0 7.5V12.5L-15 5Z" fill="#3676C4"/>
+<path d="M15 0L0 7.5V12.5L15 5Z" fill="#214E8B"/>
+<path d="M-15 0L0 -7.5L15 0L0 7.5Z" fill="#6BAEFA"/>
+<path d="M-14 0L0 7L14 0" fill="none" stroke="#B7DCFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-9 -7)">
+<path d="M-15 0L0 7.5V12.5L-15 5Z" fill="#20A495"/>
+<path d="M15 0L0 7.5V12.5L15 5Z" fill="#1D6972"/>
+<path d="M-15 0L0 -7.5L15 0L0 7.5Z" fill="#54D9C4"/>
+<path d="M-14 0L0 7L14 0" fill="none" stroke="#AEFAEF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(25 -7)">
+<path d="M-15 0L0 7.5V12.5L-15 5Z" fill="#8A63D8"/>
+<path d="M15 0L0 7.5V12.5L15 5Z" fill="#553AA2"/>
+<path d="M-15 0L0 -7.5L15 0L0 7.5Z" fill="#BC9DFA"/>
+<path d="M-14 0L0 7L14 0" fill="none" stroke="#E7DBFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-25 8)">
+<path d="M-15 0L0 7.5V12.5L-15 5Z" fill="#3198D7"/>
+<path d="M15 0L0 7.5V12.5L15 5Z" fill="#195FA8"/>
+<path d="M-15 0L0 -7.5L15 0L0 7.5Z" fill="#84D8FF"/>
+<path d="M-14 0L0 7L14 0" fill="none" stroke="#D7F4FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(9 8)">
+<path d="M-15 0L0 7.5V12.5L-15 5Z" fill="#16AC84"/>
+<path d="M15 0L0 7.5V12.5L15 5Z" fill="#0A735F"/>
+<path d="M-15 0L0 -7.5L15 0L0 7.5Z" fill="#64E1B4"/>
+<path d="M-14 0L0 7L14 0" fill="none" stroke="#CEFAE7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(43 8)">
+<path d="M-15 0L0 7.5V12.5L-15 5Z" fill="#FC6B48"/>
+<path d="M15 0L0 7.5V12.5L15 5Z" fill="#BF4327"/>
+<path d="M-15 0L0 -7.5L15 0L0 7.5Z" fill="#FFAB74"/>
+<path d="M-14 0L0 7L14 0" fill="none" stroke="#FFDCAB" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M24 70H616M24 268H616M24 466H616M320 84V254M320 282V452M320 480V678" fill="none" stroke="#263F55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="268" r="4" fill="#2D4966"/>
+<circle cx="320" cy="466" r="4" fill="#2D4966"/>
+<g transform="translate(162 70)" text-anchor="middle">
+<g transform="translate(0 55)" aria-hidden="true">
+<path d="M-122 -22h60.1M62 -22h60.1M-122 -7h60.1M62 -7h60.1M-122 8h60.1M62 8h60.1M-122 23h60.1M62 23h60.1" fill="none" stroke="#2D4966" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14.9"/>
+<ellipse cx="0" cy="35" rx="43" ry="5" fill="#030B18" opacity="0.35"/>
+<g transform="translate(0 8)">
+<path d="M-42 0L0 21V29L-42 8Z" fill="#3676C4"/>
+<path d="M42 0L0 21V29L42 8Z" fill="#214E8B"/>
+<path d="M-42 0L0 -21L42 0L0 21Z" fill="#6BAEFA"/>
+<path d="M-41 0L0 20.5L41 0" fill="none" stroke="#B7DCFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-39-1L0 19.5L39-1V7L0 26.5L-39 7Z" fill="#B7DCFF"/>
+<path d="M0 19.5L39-1V7L0 26.5Z" fill="#6BAEFA"/>
+<g transform="translate(0 -6)">
+<path d="M-42 0L0 21V27L-42 6Z" fill="#3676C4"/>
+<path d="M42 0L0 21V27L42 6Z" fill="#214E8B"/>
+<path d="M-42 0L0 -21L42 0L0 21Z" fill="#6BAEFA"/>
+<path d="M-41 0L0 20.5L41 0" fill="none" stroke="#B7DCFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-32-6L-1-22L32-6L0 10Z" fill="#B7DCFF"/>
+<path d="M-20-7L0-17M-14-4L6-14M-8-1L4-7" fill="none" stroke="#3676C4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20-12L32-6L14 3V19L8 16L2 25V9Z" fill="#FC6B48"/>
+<path d="M-39 3L-2 22" fill="none" stroke="#6BAEFA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-27 21L-10 29.5" fill="none" stroke="#B7DCFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-24" cy="-23" r="3" fill="#6BAEFA"/>
+<circle cx="-14" cy="-29" r="2.2" fill="#3676C4"/>
+</g>
+<text x="0" y="123" font-size="25" font-weight="700" fill="#F3F8FF">LV24 Brain</text>
+<text x="0" y="154" font-size="22" font-weight="400" fill="#C3D5E9">Решения команды</text>
+<text x="0" y="181" font-size="22" font-weight="400" fill="#C3D5E9">и история проекта</text>
+</g>
+<g transform="translate(478 70)" text-anchor="middle">
+<g transform="translate(0 55)" aria-hidden="true">
+<path d="M-122 -22h60.1M62 -22h60.1M-122 -7h60.1M62 -7h60.1M-122 8h60.1M62 8h60.1M-122 23h60.1M62 23h60.1" fill="none" stroke="#2D4966" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14.9"/>
+<ellipse cx="0" cy="35" rx="43" ry="5" fill="#030B18" opacity="0.35"/>
+<path d="M0-15V-2L-30 13M0-2L30 13M-30 13L0 28L30 13" fill="none" stroke="#20A495" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(0 -21)">
+<path d="M-18 0L0 9V25L-18 16Z" fill="#20A495"/>
+<path d="M18 0L0 9V25L18 16Z" fill="#1D6972"/>
+<path d="M-18 0L0 -9L18 0L0 9Z" fill="#54D9C4"/>
+<path d="M-17 0L0 8.5L17 0" fill="none" stroke="#AEFAEF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-30 9)">
+<path d="M-16 0L0 8V23L-16 15Z" fill="#3676C4"/>
+<path d="M16 0L0 8V23L16 15Z" fill="#214E8B"/>
+<path d="M-16 0L0 -8L16 0L0 8Z" fill="#6BAEFA"/>
+<path d="M-15 0L0 7.5L15 0" fill="none" stroke="#B7DCFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(30 9)">
+<path d="M-16 0L0 8V23L-16 15Z" fill="#20A495"/>
+<path d="M16 0L0 8V23L16 15Z" fill="#1D6972"/>
+<path d="M-16 0L0 -8L16 0L0 8Z" fill="#54D9C4"/>
+<path d="M-15 0L0 7.5L15 0" fill="none" stroke="#AEFAEF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="0" cy="28" r="5" fill="#54D9C4"/>
+<circle cx="0" cy="28" r="2.3" fill="#1D6972"/>
+<path d="M-12-19L-5-15.5M-40 12L-34 15M20 12L26 15" fill="none" stroke="#AEFAEF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="0" y="123" font-size="25" font-weight="700" fill="#F3F8FF">LV24 Diagram</text>
+<text x="0" y="154" font-size="22" font-weight="400" fill="#C3D5E9">Диаграммы архитектуры</text>
+<text x="0" y="181" font-size="22" font-weight="400" fill="#C3D5E9">и схемы баз данных</text>
+</g>
+<g transform="translate(162 268)" text-anchor="middle">
+<g transform="translate(0 55)" aria-hidden="true">
+<path d="M-122 -22h60.1M62 -22h60.1M-122 -7h60.1M62 -7h60.1M-122 8h60.1M62 8h60.1M-122 23h60.1M62 23h60.1" fill="none" stroke="#2D4966" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14.9"/>
+<ellipse cx="0" cy="35" rx="43" ry="5" fill="#030B18" opacity="0.35"/>
+<path d="M-43-20Q-43-27-36-27H-18L-9-18H19Q26-18 26-11V25H-35Q-43 25-43 17Z" fill="#553AA2"/>
+<rect x="-37" y="-13" width="59" height="32" rx="4" fill="#E7DBFF"/>
+<path d="M-43 18V-2Q-43-8-36-8H22Q29-8 29-1V22Q29 29 22 29H-36Q-43 29-43 22Z" fill="#8A63D8"/>
+<path d="M-43-2Q-43-8-36-8H22Q28-8 29-1L-14 29H-36Q-43 29-43 22Z" fill="#BC9DFA"/>
+<rect x="-15" y="-26" width="58" height="47" rx="7" fill="#E7DBFF"/>
+<rect x="-12" y="-16" width="52" height="34" rx="4" fill="#1B2851"/>
+<circle cx="-8" cy="-21" r="2.1" fill="#553AA2"/>
+<circle cx="-1" cy="-21" r="2.1" fill="#8A63D8"/>
+<circle cx="6" cy="-21" r="2.1" fill="#BC9DFA"/>
+<path d="M-3-7L6 0L-3 7M13 7H23" fill="none" stroke="#54D9C4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-33 0H-23" fill="none" stroke="#E7DBFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="0" y="123" font-size="22" font-weight="700" fill="#F3F8FF" textLength="276" lengthAdjust="spacingAndGlyphs">LV24 Desktop Commander</text>
+<text x="0" y="154" font-size="22" font-weight="400" fill="#C3D5E9">Вы задаёте права ИИ</text>
+<text x="0" y="181" font-size="22" font-weight="400" fill="#C3D5E9">для выбранных папок</text>
+</g>
+<g transform="translate(478 268)" text-anchor="middle">
+<g transform="translate(0 55)" aria-hidden="true">
+<path d="M-122 -22h60.1M62 -22h60.1M-122 -7h60.1M62 -7h60.1M-122 8h60.1M62 8h60.1M-122 23h60.1M62 23h60.1" fill="none" stroke="#2D4966" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14.9"/>
+<ellipse cx="0" cy="35" rx="43" ry="5" fill="#030B18" opacity="0.35"/>
+<g transform="translate(-19 -11)">
+<path d="M-19-15H19Q26-15 26-8V8Q26 15 19 15H-19Q-26 15-26 8V-8Q-26-15-19-15Z" fill="#553AA2"/>
+<path d="M-19 11V23L-5 11Z" fill="#553AA2"/>
+<rect x="-26" y="-18" width="52" height="31" rx="8" fill="#BC9DFA"/>
+<path d="M-19 8V20L-5 8Z" fill="#BC9DFA"/>
+<circle cx="-10" cy="-3" r="2.8" fill="#553AA2"/>
+<circle cx="0" cy="-3" r="2.8" fill="#553AA2"/>
+<circle cx="10" cy="-3" r="2.8" fill="#553AA2"/>
+</g>
+<g transform="translate(19 -4)">
+<path d="M-19-15H19Q26-15 26-8V8Q26 15 19 15H-19Q-26 15-26 8V-8Q-26-15-19-15Z" fill="#1D6972"/>
+<path d="M19 11V23L5 11Z" fill="#1D6972"/>
+<rect x="-26" y="-18" width="52" height="31" rx="8" fill="#54D9C4"/>
+<path d="M19 8V20L5 8Z" fill="#54D9C4"/>
+<circle cx="-10" cy="-3" r="2.8" fill="#1D6972"/>
+<circle cx="0" cy="-3" r="2.8" fill="#1D6972"/>
+<circle cx="10" cy="-3" r="2.8" fill="#1D6972"/>
+</g>
+<g transform="translate(-5 12)">
+<path d="M-19-15H19Q26-15 26-8V8Q26 15 19 15H-19Q-26 15-26 8V-8Q-26-15-19-15Z" fill="#195FA8"/>
+<path d="M-19 11V23L-5 11Z" fill="#195FA8"/>
+<rect x="-26" y="-18" width="52" height="31" rx="8" fill="#84D8FF"/>
+<path d="M-19 8V20L-5 8Z" fill="#84D8FF"/>
+<circle cx="-10" cy="-3" r="2.8" fill="#195FA8"/>
+<circle cx="0" cy="-3" r="2.8" fill="#195FA8"/>
+<circle cx="10" cy="-3" r="2.8" fill="#195FA8"/>
+</g>
+</g>
+<text x="0" y="123" font-size="22" font-weight="700" fill="#F3F8FF" textLength="260" lengthAdjust="spacingAndGlyphs">lv24-opencode-consilium</text>
+<text x="0" y="154" font-size="22" font-weight="400" fill="#C3D5E9">Модели независимо</text>
+<text x="0" y="181" font-size="22" font-weight="400" fill="#C3D5E9">оценивают предложение</text>
+</g>
+<g transform="translate(162 466)" text-anchor="middle">
+<g transform="translate(0 55)" aria-hidden="true">
+<path d="M-122 -22h60.1M62 -22h60.1M-122 -7h60.1M62 -7h60.1M-122 8h60.1M62 8h60.1M-122 23h60.1M62 23h60.1" fill="none" stroke="#2D4966" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14.9"/>
+<ellipse cx="0" cy="35" rx="43" ry="5" fill="#030B18" opacity="0.35"/>
+<path d="M-33-21L0-35L33-21V-5Q33 22 0 38Q-33 22-33-5Z" fill="#0A735F"/>
+<path d="M-33-23L0-37L33-23V-8Q33 19 0 35Q-33 19-33-8Z" fill="#64E1B4"/>
+<path d="M0-37L33-23V-8Q33 19 0 35Z" fill="#16AC84"/>
+<path d="M-26-18L0-29L26-18V-8Q26 13 0 27Q-26 13-26-8Z" fill="#0A735F"/>
+<path d="M-26-18L0-29V27Q-26 13-26-8Z" fill="#16AC84"/>
+<path d="M-13-4L-4 5L14-12" fill="none" stroke="#F1FFFC" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-44-13V3M44-13V3" fill="none" stroke="#64E1B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-44" cy="11" r="1.9" fill="#64E1B4"/>
+<circle cx="44" cy="11" r="1.9" fill="#64E1B4"/>
+</g>
+<text x="0" y="123" font-size="25" font-weight="700" fill="#F3F8FF">LV24 Vigil</text>
+<text x="0" y="154" font-size="22" font-weight="400" fill="#C3D5E9">Локальная проверка</text>
+<text x="0" y="181" font-size="22" font-weight="400" fill="#C3D5E9">безопасности кода.</text>
+<text x="0" y="208" font-size="22" font-weight="400" fill="#C3D5E9">Разбор с ИИ по запросу</text>
+</g>
+<g transform="translate(478 466)" text-anchor="middle">
+<g transform="translate(0 55)" aria-hidden="true">
+<path d="M-122 -22h60.1M62 -22h60.1M-122 -7h60.1M62 -7h60.1M-122 8h60.1M62 8h60.1M-122 23h60.1M62 23h60.1" fill="none" stroke="#2D4966" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".1 14.9"/>
+<ellipse cx="0" cy="35" rx="43" ry="5" fill="#030B18" opacity="0.35"/>
+<ellipse cx="0" cy="27" rx="37" ry="8" fill="#FC6B48" opacity="0.23"/>
+<path d="M-11-29H11V-10L29 18Q35 30 22 30H-22Q-35 30-29 18L-11-10Z" fill="#FFDCAB"/>
+<path d="M2-28H11V-10L29 18Q35 30 22 30H8Q24 29 18 18L2-10Z" fill="#FFAB74"/>
+<rect x="-16" y="-32" width="32" height="7" rx="3.5" fill="#FFAB74"/>
+<path d="M-14 4Q-4 8 3 4Q10 0 14 4L24 19Q28 25 20 25H-20Q-28 25-24 19Z" fill="#FC6B48"/>
+<path d="M-21 17Q-7 11 0 17Q8 21 21 14L24 19Q28 25 20 25H-20Q-28 25-24 19Z" fill="#BF4327"/>
+<circle cx="-8" cy="12" r="2.7" fill="#FFDCAB"/>
+<circle cx="9" cy="8" r="2" fill="#FFDCAB"/>
+<circle cx="1" cy="20" r="2.4" fill="#FFAB74"/>
+<circle cx="-20" cy="-14" r="3" fill="#FFAB74"/>
+<circle cx="21" cy="-16" r="3.2" fill="#FC6B48"/>
+<circle cx="29" cy="-26" r="2" fill="#FFAB74"/>
+<path d="M-32-25V-13M-38-19H-26" fill="none" stroke="#FFAB74" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="0" y="123" font-size="25" font-weight="700" fill="#F3F8FF">LV24 Forge</text>
+<text x="0" y="154" font-size="22" font-weight="400" fill="#C3D5E9" textLength="270" lengthAdjust="spacingAndGlyphs">Закрытая ИИ-лаборатория.</text>
+<text x="0" y="181" font-size="22" font-weight="400" fill="#C3D5E9">Изучаем архитектуру</text>
+<text x="0" y="208" font-size="22" font-weight="400" fill="#C3D5E9">локальных моделей</text>
+</g>
+</g>
+</svg>

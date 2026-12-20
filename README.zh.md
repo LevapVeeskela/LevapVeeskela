@@ -4,140 +4,139 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-dark-zh.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-zh.svg">
-    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-zh.svg" alt="Paul — 明斯克的高级软件工程师。为人和 AI 智能体打造本地优先的软件。" width="100%">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-zh.svg" alt="Paul · 明斯克的高级软件工程师 · LV24 与 Harvest" width="100%">
   </picture>
 </p>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/tagline-dark-zh.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/tagline-light-zh.svg">
-  <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/tagline-light-zh.svg" alt="面向 AI 智能体的本地优先工具 · 通过 MCP 实现编排、记忆与评审 · 每天运行多智能体工作流 · 正在打造 LV24 与 Harvest" width="640">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/tagline-dark-zh.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/tagline-light-zh.svg">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/tagline-light-zh.svg" alt="软件架构 · 应用开发 · AI 与 MCP" width="640">
+  </picture>
 </p>
 
 <div align="center">
 
-[AI 与智⁠能⁠体](#user-content-ai-与智能体) &nbsp;·&nbsp; [架⁠构](#user-content-架构与扩展) &nbsp;·&nbsp; [开⁠源⁠项⁠目](#user-content-开源项目) &nbsp;·&nbsp; [LV24 与 Harvest](#user-content-线上产品) &nbsp;·&nbsp; [职⁠业⁠路⁠径](#user-content-职业路径) &nbsp;·&nbsp; [联⁠系](#user-content-联系)
+[产品](#user-content-线上产品) &nbsp;·&nbsp; [工程实践](#user-content-工程实践) &nbsp;·&nbsp; [LV24 生态](#user-content-lv24-生态与-ai-智能体) &nbsp;·&nbsp; [开源项目](#user-content-开源项目) &nbsp;·&nbsp; [职业经历](#user-content-职业路径) &nbsp;·&nbsp; [联系](#user-content-联系)
 
 </div>
 
-我是 **Paul**，常驻明斯克的高级软件工程师，在产品公司工作了 9 年。工作中，前端是 React 和 TypeScript，后端是 Go 和 .NET 服务；做自己的产品时，则选用最适合问题的工具。我仍然亲自设计数据模型、发布版本、评审 pull request，并参与值班。
+我是 **Paul**，一名在明斯克工作的高级软件工程师。自 **2017 年**以来，我一直在产品团队工作，专注于**软件架构设计**和 **AI 工程**。
 
-我把大部分个人时间投入到 **AI 工程**上：为编程智能体开发并维护编排系统，以及它们所用的记忆与 MCP 工具，还有线上运行的 LLM 功能。这些工具都是本地优先的：运行在你自己的机器上，状态保存在普通文件、git 仓库或本地数据库里。我也在做 **LV24**（以地图为核心的白俄罗斯城市平台）和 **Harvest**（跨平台怪潮生存 Roguelite）。
+在 [LV24](https://lv24.by/about)，从绘制第一张架构图、设计数据模型，到把应用发布到 App Store 和 RuStore，我都亲自参与。我编写后端服务、开发界面、部署应用，也负责上线后的运维。
 
-## AI 与智能体
+## 我最近在做什么
 
-我每天都和智能体一起工作，也为它们搭建配套系统：谁负责什么、记住什么、能用哪些工具、结果如何验证。
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/agents-dark-zh.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/agents-light-zh.svg">
-  <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/agents-light-zh.svg" alt="工具如何协作：AI 智能体调用 MCP 服务器和 CLI，数据留在你自己的机器上" width="600">
-</picture>
-</p>
-
-| 方向 | 我开发和维护的内容 | 位置 |
-| --- | --- | --- |
-| **编排** | 编排智能体把任务拆成相互独立的工作包，在 Claude Code、Codex 和 OpenCode 中并行运行子智能体，各自负责不同文件；集成之前，由评审智能体逐一检查结果。 | 日常实践 |
-| **多模型评审** | 四位专家在不同模型上并行作答，再由主席模型汇总成一份计划。支持工具调用的免费模型会被自动发现、排序和探测。 | [lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium) |
-| **记忆与交接** | 项目状态、决策、失败的尝试和交接记录：每个智能体在会话开始时读取、结束时写回，在任何机器上都一样。为 Claude Code、Codex 和 OpenCode 提供会话钩子。 | [lv24-brain](https://github.com/LevapVeeskela/lv24-brain) |
-| **进程监管** | 桌面监管程序负责启动后台智能体、监控其状态、崩溃后自动重启，并展示计划任务和运行记录。 | [lv24-brain-desktop](https://github.com/LevapVeeskela/lv24-brain-desktop) |
-| **通过 MCP 提供工具** | CLI 和 MCP 服务器背后是同一个领域核心：安全审计、SEO 数据、架构图、Wi-Fi 诊断。 | [lv24-vigil](https://github.com/LevapVeeskela/lv24-vigil)、[lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer)、[lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram) |
-| **安全边界** | 先做确定性检查，再交给模型：Vigil 只发送最少的上下文，而且只发给你选择的模型。 | [lv24-vigil](https://github.com/LevapVeeskela/lv24-vigil) |
-| **VS Code 扩展** | 为一款闭源的本地 LLM 编辑器开发：支持 Agent Mode 和模型工具的聊天模型提供方、Hugging Face 的 GGUF 模型浏览器，以及一个运行时项目的语言支持。 | 闭源项目 |
-| **线上 LLM** | LV24 的所有 LLM 调用（助手、Telegram 机器人、内容翻译）都经过同一个兼容 OpenAI 的密钥代理。 | [lv24.by](https://lv24.by) |
-
-## 架构与扩展
-
-| 方向 | 我做过的事 |
-| --- | --- |
-| **从单体到微服务** | 2021 年带领小团队把单体应用重写为微服务。 |
-| **服务平台** | LV24 由 20 多个 NestJS 和 Go 服务组成，前面是 nginx 网关，后端使用 PostgreSQL、实时服务和用于日志的 ClickHouse。 |
-| **共享核心** | 同一个领域模型支撑多个入口：CLI、MCP 服务器、桌面应用和 Flutter 客户端。 |
-| **确定性模拟** | Harvest 的同一套确定性模拟运行在网页、移动端、Steam 桌面版和服务器上，并配有回放校验器。 |
-| **容量控制** <img src="https://img.shields.io/badge/in%20development-F59E0B?style=flat-square" alt="in development" height="18" align="absmiddle"> | 兼容 OpenAI 的 AI 网关，带公平排队的准入控制和 PostgreSQL 用量账本；以及一个在容器中为每位用户运行智能体工作区的编排器。 |
-| **团队与流程** | 自 2017 年起负责新项目架构、代码评审、任务规划和技术面试。 |
-
-## 开源项目
-
-| 项目 | 用途 | 技术 | 版本 |
-| --- | --- | --- | --- |
-| **[lv24-brain](https://github.com/LevapVeeskela/lv24-brain)**<br><sub>[文档](https://brain.lv24.by) · [PyPI](https://pypi.org/project/lv24-brain/)</sub> | 面向 AI 编程智能体与开发者的项目记忆：下一次会话从上次停下的地方继续。数据是你自己 git 仓库里的 Markdown。 | `Go` `MCP` `CLI` | [![lv24-brain release](https://img.shields.io/github/v/release/LevapVeeskela/lv24-brain?style=flat-square&label=&color=0369A1)](https://github.com/LevapVeeskela/lv24-brain/releases) |
-| **[lv24-vigil](https://github.com/LevapVeeskela/lv24-vigil)**<br><sub>[PyPI](https://pypi.org/project/lv24-vigil/) · [Action](https://github.com/marketplace/actions/vigil-security-scan)</sub> | 本地优先的安全审计工具：先运行确定性规则，需要时再用你自己的模型分析结果。 | `Go` `MCP` | [![lv24-vigil release](https://img.shields.io/github/v/release/LevapVeeskela/lv24-vigil?style=flat-square&label=&color=0369A1)](https://github.com/LevapVeeskela/lv24-vigil/releases) |
-| **[lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium)** | OpenCode 的 AI 专家委员会：多个模型并行评审，再由主席模型汇总成一份计划。 | `TypeScript` `MCP` | [![lv24-opencode-consilium release](https://img.shields.io/github/v/release/LevapVeeskela/lv24-opencode-consilium?style=flat-square&label=&color=0369A1)](https://github.com/LevapVeeskela/lv24-opencode-consilium/releases) |
-| **[lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer)**<br><sub>[文档](https://seo.lv24.by) · [PyPI](https://pypi.org/project/lv24-seo/)</sub> | 以免费数据源为主的 SEO 控制中心：Search Console、Yandex、Bing、CrUX 和 PSI，并定时发送邮件报告。 | `Python` `MCP` | [![lv24-seo-optimizer release](https://img.shields.io/github/v/release/LevapVeeskela/lv24-seo-optimizer?style=flat-square&label=&color=0369A1)](https://github.com/LevapVeeskela/lv24-seo-optimizer/releases) |
-| **[lv24-Wifi-Explorer](https://github.com/LevapVeeskela/lv24-Wifi-Explorer)** | 面向用户与 AI 智能体的 Wi-Fi 扫描工具：桌面应用、Flutter 客户端、CLI 和 MCP 服务器。 | `TypeScript` `Flutter` | [![lv24-Wifi-Explorer release](https://img.shields.io/github/v/release/LevapVeeskela/lv24-Wifi-Explorer?style=flat-square&label=&color=0369A1)](https://github.com/LevapVeeskela/lv24-Wifi-Explorer/releases) |
-| **[lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram)** | 通过 MCP 实现架构即代码：Mermaid、基于实时 PostgreSQL 结构的 ER 图、仓库扫描和 draw.io 桥接。 | `TypeScript` `MCP` | [![lv24-diagram release](https://img.shields.io/github/v/release/LevapVeeskela/lv24-diagram?style=flat-square&label=&color=0369A1)](https://github.com/LevapVeeskela/lv24-diagram/releases) |
-
-**其他公开项目**
-
-| 仓库 | 简介 |
-| --- | --- |
-| [lv24-brain-desktop](https://github.com/LevapVeeskela/lv24-brain-desktop) | LV24 Brain 桌面外壳：托盘、智能体监管、签名更新 |
-| [cv](https://github.com/LevapVeeskela/cv) | 完全在浏览器中运行的简历生成器 |
-| [lv24-vending-machine](https://github.com/LevapVeeskela/lv24-vending-machine) | 支持可插拔智能体的确定性交易内核 |
-| [homebrew-tap](https://github.com/LevapVeeskela/homebrew-tap) · [scoop-bucket](https://github.com/LevapVeeskela/scoop-bucket) | LV24 应用的 Homebrew 和 Scoop 安装源 |
-
-**闭源开发**：另有 13 个项目正在积极开发中，包括身份认证服务（IdP）、Rust 运行时、基于本地 LLM 的代码编辑器等。部分项目日后可能开源。
+- 在我们的内部 AI 实验室 **LV24 Forge**，我研究如何改进模型架构，让企业能更好地在自己的设备上运行模型。
+- 为**自主 AI 智能体**开发工具，让它们记住团队的决策，并在授权范围内工作。
+- 持续开发城市服务平台 **LV24 City**，完善白俄罗斯本地活动和服务的交互式地图。
+- 开发**跨平台应用**和开发者工具，包括桌面实用程序和 VS Code 扩展。
 
 ## 线上产品
 
-| 产品 | 简介 | 平台 | 状态 |
-| --- | --- | --- | --- |
-| **[LV24](https://lv24.by)** | 以地图为核心的白俄罗斯城市平台：新闻、活动、电影、地点、汇率和各类服务，都在一张地图上。 | 网页、Flutter、API | <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="absmiddle"> |
-| **[Harvest](https://harvest.lv24.by)** | 跨平台怪潮生存 Roguelite：所有平台共用同一套确定性模拟。 | 网页、移动端、Steam 桌面版 | <img src="https://img.shields.io/badge/live-22C55E?style=flat-square" alt="live" height="18" align="absmiddle"> |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/agents-dark-zh.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/agents-light-zh.svg">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/agents-light-zh.svg" alt="我的项目涵盖城市服务、移动应用、Harvest、LV24 Desktop Commander、VS Code 与 MCP、LV24 Brain 以及非公开实验室 LV24 Forge。" width="640">
+  </picture>
+</p>
+
+- **[LV24 City](https://lv24.by/)** 将白俄罗斯各地的音乐会、电影场次、周边场所和本地新闻汇集在一张地图上。我用 Flutter 开发了 **LV24 Mobile** 移动客户端，支持 [iOS](https://apps.apple.com/by/app/lv24/id6834985323) 和 [Android](https://www.rustore.ru/catalog/app/by.lv24.lv24)。[下载 Android APK](https://lv24.by/downloads/lv24-android.apk)
+- **[LV24 CV](https://lv24.by/cv)** 让你在浏览器里制作简历、导出文件或分享链接。
+- **[Harvest（收获）](https://harvest.lv24.by/)** 是一款支持 1 至 4 人合作的生存类 Roguelite 游戏。可在浏览器、[iOS](https://apps.apple.com/us/app/harvest-%D0%B6%D0%B0%D1%82%D0%B2%D0%B0/id6834985210) 和 [Android](https://harvest.lv24.by/download/harvest-android.apk) 上游玩，桌面版尚未发布。
+- **[LV24 Desktop Commander](https://mcp.lv24.by/)** 通过 MCP 让 ChatGPT、Claude 等 AI 助手访问你在电脑上选定的文件夹。你可以指定权限，在保存前查看修改内容。
+- **[LV24 Brain](https://brain.lv24.by/)** 将团队决策、失败的尝试和交接记录以 Markdown 文件保存在团队自己的 Git 仓库中，开发者和编程智能体都能接着上次的进度继续工作。
+
+## 工程实践
+
+- **架构与 API。** 我划分微服务边界，用架构图说明服务间如何交换数据。在 LV24，我参与了后端从 NestJS 向 Go 的迁移。
+- **地图与路线。** 我用 PostGIS 存储地理数据，用 MapLibre 在地图上显示附近的地点和连接这些地点的路线。
+- **跨平台开发。** 我用 React 和 TypeScript 开发网页，用 Flutter 构建 iOS 和 Android 应用。开发 Windows、macOS 和 Linux 桌面应用时，我会选用 Rust 搭配 Tauri，或使用 Electron。
+- **游戏模拟。** Harvest 的客户端和服务器共用一套确定性模拟逻辑。服务器重放玩家的操作，核验该局游戏的结果。
+- **部署与运维。** 我搭建 CI/CD 流水线，用 Docker 部署服务。上线后，我会监控服务状态，并通过日志排查故障。
+- **开发者工具。** 我开发命令行工具（CLI）、SDK 和模型上下文协议（MCP）服务器。将业务规则与界面分离后，同一操作在终端和桌面应用中就能得到一致的结果。
+
+## LV24 生态与 AI 智能体
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/ecosystem-dark-zh.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/ecosystem-light-zh.svg">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/ecosystem-light-zh.svg" alt="LV24 Brain 记录决策，LV24 Diagram 绘制架构图，LV24 Desktop Commander 管理项目访问权限，lv24-opencode-consilium 汇总多个模型的评审意见，LV24 Vigil 检查代码安全，LV24 Forge 研究本地模型架构。" width="640">
+  </picture>
+</p>
+
+修改 API 之前，我可以直接在 VS Code 中请助手从 **LV24 Brain** 查出团队当初做出某个决策的原因。并行使用 Claude Code、Codex 和 OpenCode 时，我会让每个智能体负责不同的文件。合并之前，我会运行测试并审查代码。
+
+在 LV24 平台上，AI 助手、Telegram 机器人和翻译服务通过同一个网关调用语言模型。我们还为企业现有的应用集成 AI，并针对具体任务微调模型，例如按照企业自定的规则对客户请求进行分类。
+
+## 开源项目
+
+**开发工具**
+
+- [LV24 Brain](https://github.com/LevapVeeskela/lv24-brain) — 让团队和智能体共享项目记忆，提供用 Go 编写的命令行工具和 MCP 服务器。[PyPI](https://pypi.org/project/lv24-brain/)
+- [lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium) — 多个模型独立评审同一份提案，主审模型再将各方意见整理成一份计划。
+- [LV24 ChatGPT Extension](https://github.com/LevapVeeskela/lv24-chatgpt-extension) — 非官方扩展预览版，让你在 VS Code 聊天窗口里使用 ChatGPT 和 Codex。
+- [lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram) — 使用 Mermaid 和 draw.io 绘制架构图，也能根据 PostgreSQL 数据库结构生成实体关系图。
+- [lv24-kernel](https://github.com/LevapVeeskela/lv24-kernel) · [lv24-instagram-official](https://github.com/LevapVeeskela/lv24-instagram-official) — 提供类型定义的开发包，用于对接 Instagram 官方 API。
+- [Vigil](https://github.com/LevapVeeskela/lv24-vigil) — 在本地检查代码安全，可选择让 AI 协助分析结果。[PyPI](https://pypi.org/project/lv24-vigil/) · [GitHub Action](https://github.com/marketplace/actions/vigil-security-scan)
+
+**桌面应用与实用工具**
+
+- [Brain Desktop](https://github.com/LevapVeeskela/lv24-brain-desktop) — 用 Rust 和 Tauri 开发的桌面应用，可搜索项目笔记、设置提醒并监控后台智能体。
+- [LV24 SEO](https://github.com/LevapVeeskela/lv24-seo-optimizer) — 汇总网站在 Google、Bing 和 Yandex 的搜索表现，并提供[桌面应用](https://github.com/LevapVeeskela/lv24-seo-optimizer-desktop)来进行技术审计。[文档](https://seo.lv24.by/) · [PyPI](https://pypi.org/project/lv24-seo/)
+- [What is this?](https://github.com/LevapVeeskela/lv24-what-is-this) — 在 Windows 文件资源管理器里选中文件，就能向本地或云端模型提问。
+- [LV24 Vending](https://github.com/LevapVeeskela/lv24-vending-machine) — 用 Go 编写的命令行工具，在本地将交易信号与之后的市场走势进行对比，不执行交易。
+- [cv](https://github.com/LevapVeeskela/cv) — 完全在浏览器中运行的简历制作工具。
+- [WiFi Explorer](https://github.com/LevapVeeskela/lv24-Wifi-Explorer) — 比较周边网络的信号强度和信道占用情况。
+
+[所有仓库](https://github.com/LevapVeeskela?tab=repositories) · [Homebrew](https://github.com/LevapVeeskela/homebrew-tap) · [Scoop](https://github.com/LevapVeeskela/scoop-bucket)
+
+<details>
+<summary>下载发行版</summary>
+
+[LV24 Brain](https://github.com/LevapVeeskela/lv24-brain/releases) · [lv24-opencode-consilium](https://github.com/LevapVeeskela/lv24-opencode-consilium/releases) · [lv24-diagram](https://github.com/LevapVeeskela/lv24-diagram/releases) · [Vigil](https://github.com/LevapVeeskela/lv24-vigil/releases) · [LV24 SEO](https://github.com/LevapVeeskela/lv24-seo-optimizer/releases)
+
+</details>
+
+## 技术栈
+
+| 领域 | 技术 |
+| --- | --- |
+| **编程语言** | `TypeScript` `Go` `Python` `C#` `Rust` `Dart` |
+| **网页与移动端** | `React` `Angular` `Vue` `Flutter` `MapLibre` |
+| **桌面应用与扩展** | `Rust` `Tauri` `Electron` `VS Code API` |
+| **后端** | `Go` `NestJS` `ASP.NET Core` `Fastify` `FastAPI` |
+| **数据存储** | `PostgreSQL` `PostGIS` `Redis` `SQLite` `ClickHouse` |
+| **基础设施** | `Docker` `nginx` `Sentry` `GitLab CI/CD` |
+| **AI 与智能体** | `MCP` `OpenAI-compatible APIs` `GGUF` `Claude Code` `Codex` `OpenCode` |
 
 ## 职业路径
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/timeline-dark-zh.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/timeline-light-zh.svg">
-  <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/timeline-light-zh.svg" alt="职业路径：2017–2021 全栈开发工程师，2021 开发负责人，2021–2022 前端团队负责人，2022 年至今高级软件工程师" width="520">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/timeline-dark-zh.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/timeline-light-zh.svg">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/timeline-light-zh.svg" alt="从 2017 年的全栈工程师到 2022 年起担任高级软件工程师" width="520">
+  </picture>
 </p>
 
 <details>
-<summary>文字版</summary>
+<summary>查看文字版职业经历</summary>
 
-| 时间 | 经历 |
-| --- | --- |
-| 2017⁠–⁠2021 | **全栈开发工程师**。后端使用 C#/.NET，前端使用 Angular、Vue 和 React。 |
-| 2021 | **开发负责人**，带领小团队把单体应用重写为微服务。 |
-| 2021⁠–⁠2022 | **前端团队负责人**。同时推进三个产品，全部上线。 |
-| 2022 至今 | **高级软件工程师**，就职于明斯克的产品团队：架构设计、代码评审、技术面试。 |
+- **2017–2021 年 · 全栈工程师。** 用 C# 和 .NET 开发后端服务，用 Angular、Vue 和 React 构建前端界面。
+- **2021 年 · 开发负责人。** 带领一个小团队将单体应用拆分为微服务。
+- **2021–2022 年 · 前端团队负责人。** 团队并行开发了三款产品，全部顺利上线。
+- **2022 年至今 · 高级软件工程师。** 在明斯克的产品团队负责系统设计、代码评审和技术面试。
 
 </details>
 
-2017 年以来一直在产品公司工作。
-
-## 技术栈
-
-| 方向 | 技术 |
-| --- | --- |
-| **语言** | `TypeScript` `Go` `Python` `C#` `Rust` `Dart` |
-| **前端与应用** | `React` `Angular` `Vue` `Flutter` `Tauri` `VS Code API` |
-| **后端** | `NestJS` `ASP.NET Core` `Go services` `Fastify` |
-| **数据与基础设施** | `PostgreSQL` `SQLite` `ClickHouse` `Docker` `nginx` |
-| **AI** | `MCP` `OpenAI-compatible APIs` `Claude Code` `Codex` `OpenCode` `GGUF` |
-
-## 数据
-
-<div align="center">
-<a href="https://github.com/LevapVeeskela?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=38BDF8&amp;text_color=94A3B8&amp;locale=cn"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=0369A1&amp;text_color=475569&amp;locale=cn"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LevapVeeskela&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;hide_border=true&amp;disable_animations=true&amp;title_color=0369A1&amp;text_color=475569&amp;locale=cn" alt="GitHub 公开仓库中使用最多的语言" width="320"></picture></a>
-<a href="https://github.com/LevapVeeskela"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=38BDF8&amp;ring=8B5CF6&amp;fire=F59E0B&amp;currStreakNum=F8FAFC&amp;currStreakLabel=38BDF8&amp;sideNums=F8FAFC&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;locale=zh_Hans"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0369A1&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=475569&amp;locale=zh_Hans"><img src="https://streak-stats.demolab.com/?user=LevapVeeskela&amp;background=00000000&amp;hide_border=true&amp;disable_animations=true&amp;stroke=0284C7&amp;ring=7C3AED&amp;fire=D97706&amp;currStreakNum=0B1220&amp;currStreakLabel=0369A1&amp;sideNums=0B1220&amp;sideLabels=475569&amp;dates=475569&amp;locale=zh_Hans" alt="GitHub 贡献：总数、当前连续天数和最长连续天数" width="480"></picture></a>
-</div>
-<div align="center"><sub>语言占比仅统计公开仓库。</sub></div>
-
 ## 联系
 
-| 用途 | 联系方式 |
-| --- | --- |
-| **招聘合作** | [LinkedIn](https://www.linkedin.com/in/veeskela/) · [paulalexeev10@gmail.com](mailto:paulalexeev10@gmail.com) |
-| **智能体工具** | 在你使用的仓库中提交 issue，例如 [lv24-brain](https://github.com/LevapVeeskela/lv24-brain/issues) |
-| **LV24 与 Harvest** | [lv24.by](https://lv24.by) · [harvest.lv24.by](https://harvest.lv24.by) · [Telegram](https://t.me/LV24by) |
-| **其他** | [Instagram](https://www.instagram.com/levap_veeskela/) |
+欢迎通过 [LinkedIn](https://www.linkedin.com/in/veeskela/) 或邮件 [paulalexeev10@gmail.com](mailto:paulalexeev10@gmail.com) 与我洽谈工作机会或项目合作。
 
-欢迎有意思的项目合作——通过 [Telegram](https://t.me/LV24by) 或[邮件](mailto:paulalexeev10@gmail.com)联系。
+- **LV24 与 Harvest** · [Telegram](https://t.me/LV24by)
+- **个人主页** · [Instagram](https://www.instagram.com/levap_veeskela/)
+- **开源项目** · 请到对应仓库的 Issues 页面提交问题或建议，例如 [LV24 Brain](https://github.com/LevapVeeskela/lv24-brain/issues)。

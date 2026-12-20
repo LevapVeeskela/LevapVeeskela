@@ -1,33 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="726" viewBox="0 0 600 726" role="img" aria-label="Как устроены инструменты: AI-агенты вызывают MCP-серверы и CLI, а данные остаются на вашей машине">
-  <title>Как устроены инструменты: AI-агенты вызывают MCP-серверы и CLI, а данные остаются на вашей машине</title>
-  <style>
-    .pop { animation: pop 0.5s ease-out both; }
-    .down { animation: down 1.2s linear infinite; }
-    .up { animation: up 1.2s linear infinite; }
-    .glow { animation: glow 3s ease-in-out infinite; }
-    @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-    @keyframes down { to { stroke-dashoffset: -28; } }
-    @keyframes up { to { stroke-dashoffset: 28; } }
-    @keyframes glow { 50% { stroke-opacity: 0.35; } }
-    @media (prefers-reduced-motion: reduce) { .pop, .down, .up, .glow { animation: none; } }
-  </style>
-  <rect width="600" height="726" rx="18" fill="#0B1020"/>
-  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
-    <text x="24" y="38" font-size="18" font-weight="700" letter-spacing="2" fill="#38BDF8">AI-АГЕНТЫ</text>
-    <g class="pop" style="animation-delay:0.18s"><rect x="24" y="58" width="150" height="40" rx="20" fill="#111A2E" stroke="#A78BFA" stroke-width="2"/><text x="99" y="85" font-size="20" text-anchor="middle" fill="#F8FAFC">Claude Code</text></g>
-    <g class="pop" style="animation-delay:0.36s"><rect x="184" y="58" width="87" height="40" rx="20" fill="#111A2E" stroke="#A78BFA" stroke-width="2"/><text x="227.5" y="85" font-size="20" text-anchor="middle" fill="#F8FAFC">Codex</text></g>
-    <g class="pop" style="animation-delay:0.54s"><rect x="281" y="58" width="122" height="40" rx="20" fill="#111A2E" stroke="#A78BFA" stroke-width="2"/><text x="342" y="85" font-size="20" text-anchor="middle" fill="#F8FAFC">OpenCode</text></g>
-    <g class="pop" style="animation-delay:0.72s"><rect x="24" y="108" width="204" height="40" rx="20" fill="#111A2E" stroke="#A78BFA" stroke-width="2"/><text x="126" y="135" font-size="20" text-anchor="middle" fill="#F8FAFC">любой MCP-клиент</text></g>
-    <line class="down" x1="210" y1="154" x2="210" y2="198" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="up" x1="300" y1="154" x2="300" y2="198" stroke="#A78BFA" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="down" x1="390" y1="154" x2="390" y2="198" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
-    <g class="pop" style="animation-delay:0.90s"><rect class="glow" x="24" y="204" width="552" height="76" rx="14" fill="#111A2E" stroke="#38BDF8" stroke-width="2.5"/><text x="300" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="#F8FAFC">MCP-серверы · CLI</text><text x="300" y="264" font-size="19" text-anchor="middle" fill="#94A3B8">одно доменное ядро за каждым интерфейсом</text></g>
-    <line class="down" x1="210" y1="286" x2="210" y2="324" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="up" x1="300" y1="286" x2="300" y2="324" stroke="#A78BFA" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="down" x1="390" y1="286" x2="390" y2="324" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
-    <g class="pop" style="animation-delay:1.08s"><rect x="24" y="330" width="269" height="74" rx="12" fill="#111A2E" stroke="#24304A" stroke-width="2"/><text x="40" y="361" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#F8FAFC">lv24-brain</text><text x="40" y="388" font-size="18" fill="#94A3B8">память и handoff</text></g>
-    <g class="pop" style="animation-delay:1.26s"><rect x="307" y="330" width="269" height="74" rx="12" fill="#111A2E" stroke="#24304A" stroke-width="2"/><text x="323" y="361" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#F8FAFC">consilium</text><text x="323" y="388" font-size="18" fill="#94A3B8">ревью разными моделями</text></g>
-    <g class="pop" style="animation-delay:1.44s"><rect x="24" y="416" width="269" height="74" rx="12" fill="#111A2E" stroke="#24304A" stroke-width="2"/><text x="40" y="447" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#F8FAFC">lv24-vigil</text><text x="40" y="474" font-size="18" fill="#94A3B8">аудит безопасности</text></g>
-    <g class="pop" style="animation-delay:1.62s"><rect x="307" y="416" width="269" height="74" rx="12" fill="#111A2E" stroke="#24304A" stroke-width="2"/><text x="323" y="447" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#F8FAFC">seo-optimizer</text><text x="323" y="474" font-size="18" fill="#94A3B8">данные SEO</text></g>
-    <g class="pop" style="animation-delay:1.80s"><rect x="24" y="502" width="269" height="74" rx="12" fill="#111A2E" stroke="#24304A" stroke-width="2"/><text x="40" y="533" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#F8FAFC">lv24-diagram</text><text x="40" y="560" font-size="18" fill="#94A3B8">архитектура</text></g>
-    <g class="pop" style="animation-delay:1.98s"><rect x="307" y="502" width="269" height="74" rx="12" fill="#111A2E" stroke="#24304A" stroke-width="2"/><text x="323" y="533" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="600" fill="#F8FAFC">Wifi-Explorer</text><text x="323" y="560" font-size="18" fill="#94A3B8">диагностика Wi-Fi</text></g>
-    <line class="down" x1="210" y1="582" x2="210" y2="620" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="up" x1="300" y1="582" x2="300" y2="620" stroke="#A78BFA" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/><line class="down" x1="390" y1="582" x2="390" y2="620" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
-    <g class="pop" style="animation-delay:2.16s"><rect class="" x="24" y="626" width="552" height="76" rx="14" fill="#111A2E" stroke="#34D399" stroke-width="2.5"/><text x="300" y="658" font-size="22" font-weight="700" text-anchor="middle" fill="#F8FAFC">ВАША МАШИНА</text><text x="300" y="686" font-size="19" text-anchor="middle" fill="#94A3B8">Markdown в git · SQLite · файлы · ваша модель</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="566" viewBox="0 0 640 566" lang="ru" role="img" aria-labelledby="title desc">
+<title id="title">Избранные проекты</title>
+<desc id="desc">Веб- и мобильные приложения · LV24 City · LV24 Mobile · LV24 CV. Игры для браузера и смартфона · «Жатва» · Выживание для 1–4 игроков. Десктоп и инструменты разработки · LV24 Desktop Commander · MCP · VS Code. Память ИИ-агентов и ревью кода · LV24 Brain · lv24-opencode-consilium. LV24 Forge · Закрытая ИИ-лаборатория · Изучаем архитектуру локальных моделей</desc>
+<rect x="1" y="1" width="638" height="564" rx="22" fill="#101C2B" stroke="#263F55" stroke-width="2"/>
+<g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, 'Liberation Sans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<text x="32" y="49" font-size="30" font-weight="700" fill="#F3F8FF">Избранные проекты</text>
+<path d="M474 40h65l14-14h54" fill="none" stroke="#83C1FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="474" cy="40" r="5" fill="#101C2B" stroke="#83C1FF" stroke-width="2"/>
+<circle cx="539" cy="40" r="5" fill="#101C2B" stroke="#83C1FF" stroke-width="2"/>
+<circle cx="553" cy="26" r="5" fill="#101C2B" stroke="#83C1FF" stroke-width="2"/>
+<circle cx="606" cy="26" r="5" fill="#FF6C4D" stroke="#FF6C4D" stroke-width="2"/>
+<path d="M64 126V512" fill="none" stroke="#263F55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(0 121)">
+<circle cx="64" cy="0" r="33" fill="#142F4E" stroke="#83C1FF" stroke-width="2.2"/>
+<g transform="translate(64 0) scale(0.94)" fill="none" stroke="#83C1FF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M-18-11-7-16 7-11 18-16V11L7 16-7 11-18 16Z M-7-16V11 M7-11V16"/>
+</g>
+<text x="118" y="-6" font-size="26" font-weight="700" fill="#F3F8FF">Веб- и мобильные приложения</text>
+<text x="118" y="26" font-size="23" font-weight="400" fill="#C3D5E9">LV24 City · LV24 Mobile · LV24 CV</text>
+</g>
+<g transform="translate(0 217)">
+<path d="M118-48H604" fill="none" stroke="#263F55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="0" r="33" fill="#2C254B" stroke="#C4ABFF" stroke-width="2.2"/>
+<g transform="translate(64 0) scale(0.94)" fill="none" stroke="#C4ABFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M-9-11H9Q15-11 17-4L20 9Q20 18 13 14L7 7H-7L-13 14Q-20 18-20 9L-17-4Q-15-11-9-11Z M-13-2H-5 M-9-6V2 M8 0h.1 M12-5h.1"/>
+</g>
+<text x="118" y="-6" font-size="26" font-weight="700" fill="#F3F8FF">Игры для браузера и смартфона</text>
+<text x="118" y="26" font-size="23" font-weight="400" fill="#C3D5E9">«Жатва» · Выживание для 1–4 игроков</text>
+</g>
+<g transform="translate(0 313)">
+<path d="M118-48H604" fill="none" stroke="#263F55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="0" r="33" fill="#143A3B" stroke="#64DFC2" stroke-width="2.2"/>
+<g transform="translate(64 0) scale(0.94)" fill="none" stroke="#64DFC2" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="-18" y="-15" width="36" height="30" rx="5"/><path d="M-10-6-4 0-10 6 M2 6H10"/>
+</g>
+<text x="118" y="-6" font-size="26" font-weight="700" fill="#F3F8FF" textLength="460" lengthAdjust="spacingAndGlyphs">Десктоп и инструменты разработки</text>
+<text x="118" y="26" font-size="23" font-weight="400" fill="#C3D5E9">LV24 Desktop Commander · MCP · VS Code</text>
+</g>
+<g transform="translate(0 409)">
+<path d="M118-48H604" fill="none" stroke="#263F55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="0" r="33" fill="#153553" stroke="#7ECCF6" stroke-width="2.2"/>
+<g transform="translate(64 0) scale(0.94)" fill="none" stroke="#7ECCF6" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="0" cy="-13" r="5"/><circle cx="-14" cy="11" r="5"/><circle cx="14" cy="11" r="5"/><path d="M-3-9-12 6 M3-9 12 6 M-9 11H9"/>
+</g>
+<text x="118" y="-6" font-size="26" font-weight="700" fill="#F3F8FF">Память ИИ-агентов и ревью кода</text>
+<text x="118" y="26" font-size="23" font-weight="400" fill="#C3D5E9">LV24 Brain · lv24-opencode-consilium</text>
+</g>
+<g transform="translate(0 505)">
+<path d="M118-48H604" fill="none" stroke="#263F55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="0" r="33" fill="#442927" stroke="#FF9F82" stroke-width="2.2"/>
+<g transform="translate(64 0) scale(0.94)" fill="none" stroke="#FF9F82" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M-7-18H7 M-5-18V-6L-16 12Q-18 17-12 17H12Q18 17 16 12L5-6V-18 M-10 2C-4-3 3 8 10 2 M1 10h.2"/>
+</g>
+<text x="118" y="-6" font-size="24" font-weight="700" fill="#F3F8FF" textLength="466" lengthAdjust="spacingAndGlyphs">LV24 Forge · Закрытая ИИ-лаборатория</text>
+<text x="118" y="26" font-size="23" font-weight="400" fill="#C3D5E9" textLength="450" lengthAdjust="spacingAndGlyphs">Изучаем архитектуру локальных моделей</text>
+</g>
+</g>
 </svg>

@@ -1,57 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="Paul，明斯克的高级软件工程师。为人和 AI 智能体打造本地优先的软件。">
-  <title>Paul，明斯克的高级软件工程师。为人和 AI 智能体打造本地优先的软件。</title>
-  <style>@media (prefers-reduced-motion: reduce) { .pulse { display: none; } }</style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05070F"/>
-      <stop offset="1" stop-color="#0C1428"/>
-    </linearGradient>
-    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="500" y1="0" x2="960" y2="0">
-      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="0.3" stop-color="#38BDF8" stop-opacity="0.6"/>
-      <stop offset="0.75" stop-color="#8B5CF6" stop-opacity="0.6"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.15"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
-    </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#FFFFFF" opacity="0.1"/>
-    </pattern>
-    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="68"/>
-    </filter>
-    <filter id="glow" x="-40%" y="-400%" width="180%" height="900%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="frame"><rect width="960" height="320" rx="16"/></clipPath>
-  </defs>
-
-  <g clip-path="url(#frame)">
-    <rect width="960" height="320" fill="url(#bg)"/>
-    <ellipse cx="-30" cy="30" rx="420" ry="270" fill="#38BDF8" opacity="0.24" filter="url(#blur)"/>
-    <ellipse cx="860" cy="370" rx="420" ry="280" fill="#8B5CF6" opacity="0.24" filter="url(#blur)"/>
-    <ellipse cx="520" cy="390" rx="230" ry="140" fill="#F59E0B" opacity="0.1" filter="url(#blur)"/>
-    <rect width="960" height="320" fill="url(#dots)"/>
-
-    <path d="M500 296 C 600 270, 680 318, 780 292 S 900 262, 980 286" fill="none" stroke="url(#line)" stroke-width="2"/>
-    <path class="pulse" d="M500 296 C 600 270, 680 318, 780 292 S 900 262, 980 286" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round"
-          stroke-dasharray="90 900" opacity="0.9" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" from="0" to="-990" dur="10s" repeatCount="indefinite"/>
-    </path>
-
-    <circle cx="760" cy="160" r="10" fill="url(#accent)"/>
-    <path d="M798.2 111.1 A 62 62 0 0 1 798.2 208.9" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
-    <path d="M821.6 81.2 A 100 100 0 0 1 821.6 238.8" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
-    <path d="M845.0 51.3 A 138 138 0 0 1 845.0 268.7" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" opacity="0.42"/>
-  </g>
-
-  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
-    <text x="56" y="74" font-size="30" font-weight="600" letter-spacing="2" fill="#38BDF8">高级软件工程师 · 明斯克</text>
-    <text x="52" y="178" font-size="108" font-weight="700" letter-spacing="-2" fill="#F8FAFC">Paul</text>
-    <text x="56" y="234" font-size="40" fill="#CBD5E1">为人和 AI 智能体</text>
-    <text x="56" y="284" font-size="40" fill="#CBD5E1">打造本地优先的软件。</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" lang="zh" role="img" aria-labelledby="title desc">
+<title id="title">Paul · 高级软件工程师 · 明斯克</title>
+<desc id="desc">明斯克 · LV24 · Harvest</desc>
+<defs>
+<linearGradient id="paper" x2="1" y2=".3"><stop stop-color="#101C2B"/><stop offset=".99" stop-color="#153553"/></linearGradient>
+<pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7ECCF6" opacity=".2"/></pattern>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference){.track{animation: travel 12s linear infinite}@keyframes travel{to{stroke-dashoffset:-140}}}</style>
+<rect x="1" y="1" width="958" height="268" rx="22" fill="url(#paper)" stroke="#263F55" stroke-width="2"/>
+<rect x="556" y="2" width="401" height="266" rx="22" fill="url(#grid)"/>
+<g aria-hidden="true">
+<path d="M545 20V75Q545 92 528 92H493 Q473 92 473 110V124 Q473 141 490 141H581 M532 248H605Q630 248 630 223V153 M848 25V123 M915 143V185Q915 208 888 208H848 Q826 208 826 231V254" fill="none" stroke="#7ECCF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".24"/>
+<path d="M545 20V75Q545 92 528 92H493 Q473 92 473 110V124 Q473 141 490 141H581 M915 143V185Q915 208 888 208H848 Q826 208 826 231V254" fill="none" stroke="#7ECCF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="track" opacity=".7" stroke-dasharray="14 56"/>
+<circle cx="545" cy="20" r="5" fill="#101C2B" stroke="#7ECCF6" stroke-width="2"/>
+<circle cx="532" cy="248" r="5" fill="#101C2B" stroke="#7ECCF6" stroke-width="2"/>
+<circle cx="848" cy="25" r="5" fill="#101C2B" stroke="#7ECCF6" stroke-width="2"/>
+<circle cx="826" cy="254" r="5" fill="#101C2B" stroke="#7ECCF6" stroke-width="2"/>
+</g>
+<g aria-hidden="true">
+<path d="M748 70L937 164.5L748 259L559 164.5Z" fill="#1023370D"/>
+<path d="M559 148.5L748 243L748 255L559 160.5Z" fill="#1D3655"/>
+<path d="M937 148.5L748 243L748 255L937 160.5Z" fill="#13283C"/>
+<g transform="translate(748 54) matrix(21 10.5 -21 10.5 0 0)">
+<rect x="0" y="0" width="9" height="9" rx="0" fill="#203B56"/>
+<rect x="0.35" y="3.1" width="1.85" height="2.3" rx="0.28" fill="#225956"/>
+<rect x="6.3" y="5.6" width="2.4" height="2.75" rx="0.3" fill="#225956"/>
+<path d="M0 6.4 C3 5.8 3 7.8 5.6 7.1 S8 5.5 9 5.5 V6.55 C7.8 6.6 7.8 7.6 5.55 8.05 S2.6 6.7 0 7.42 Z" fill="#1762A5"/>
+<path d="M.1 6.9C2.9 6.5 3 8.3 5.6 7.58S7.8 6.2 8.9 6.04" fill="none" stroke="#456887" stroke-width="0.055" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M2.4 0H2.95V9H2.4Z M5.7 0H6.25V9H5.7Z M0 2.35H9V2.9H0Z M0 5.15H9V5.7H0Z" fill="#456887"/>
+<path d="M2.67 8.9V2.62H8.9" fill="none" stroke="#263F55" stroke-width="0.09" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".4 .28"/>
+<path d="M.1 5.41H4Q4.5 5.41 4.5 4.9V4.45" fill="none" stroke="#FF6C4D" stroke-width="0.14" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M749.5 67.8L781 83.5L751.6 98.2L720.1 82.5Z" fill="#18354E24"/>
+<path d="M718.6 79.2L750.1 94.9L750.1 71.9L718.6 56.2Z" fill="#627DB8"/>
+<path d="M779.5 80.3L750.1 94.9L750.1 71.9L779.5 57.3Z" fill="#3A5590"/>
+<path d="M748 41.5L779.5 57.3L750.1 71.9L718.6 56.2Z" fill="#BBD4FC"/>
+<path d="M722.8,65.3L745.9,76.8" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M775.3,66.3L754.3,76.8" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M722.8,73.3L745.9,84.8" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M775.3,74.3L754.3,84.8" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M806.6 95.3L829.7 106.8L800.3 121.5L777.2 110Z" fill="#18354E24"/>
+<path d="M775.7 106.7L798.8 118.3L798.8 79.3L775.7 67.7Z" fill="#42A89A"/>
+<path d="M828.2 103.6L798.8 118.3L798.8 79.3L828.2 64.6Z" fill="#186662"/>
+<path d="M805.1 53L828.2 64.6L798.8 79.3L775.7 67.7Z" fill="#94E5DB"/>
+<path d="M779.9,76.8L794.6,84.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M824,73.7L803,84.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M779.9,84.8L794.6,92.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M824,81.7L803,92.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M779.9,92.8L794.6,100.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M824,89.7L803,100.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M779.9,100.8L794.6,108.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M824,97.7L803,108.2" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M837 111.1L853 119.1L822.5 134.3L806.6 126.3Z" fill="#18354E24"/>
+<path d="M805.1 123.1L821.1 131.1L821.1 111.1L805.1 103.1Z" fill="#627DB8"/>
+<path d="M851.5 115.8L821.1 131.1L821.1 111.1L851.5 95.8Z" fill="#3A5590"/>
+<path d="M835.6 87.9L851.5 95.8L821.1 111.1L805.1 103.1Z" fill="#BBD4FC"/>
+<path d="M809.3,112.2L816.9,116" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M847.3,104.9L825.3,116" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M809.3,120.2L816.9,124" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M847.3,112.9L825.3,124" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M688.6 100.1v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="688.6" cy="90.1" rx="4.9" ry="7.2" fill="#45C6A1"/>
+<path d="M705 107v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="705" cy="94" rx="4.9" ry="9.1" fill="#45C6A1"/>
+<path d="M685 118.7v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="685" cy="108.7" rx="4.9" ry="7.2" fill="#45C6A1"/>
+<path d="M668.6 109.4v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="668.6" cy="95.4" rx="4.9" ry="9.8" fill="#45C6A1"/>
+<path d="M879.7 130.8L917.5 149.7L883.9 166.5L846.1 147.6Z" fill="#18354E24"/>
+<path d="M844.6 144.3L882.4 163.2L882.4 131.2L844.6 112.3Z" fill="#2A5891"/>
+<path d="M916 146.4L882.4 163.2L882.4 131.2L916 114.4Z" fill="#123766"/>
+<path d="M878.2 95.5L916 114.4L882.4 131.2L844.6 112.3Z" fill="#8CB3F5"/>
+<path d="M848.8,121.4L878.2,136.1" fill="none" stroke="#8CB3F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M911.8,123.5L886.6,136.1" fill="none" stroke="#8CB3F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M848.8,129.4L878.2,144.1" fill="none" stroke="#8CB3F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M911.8,131.5L886.6,144.1" fill="none" stroke="#8CB3F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M848.8,137.4L878.2,152.1" fill="none" stroke="#8CB3F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M911.8,139.5L886.6,152.1" fill="none" stroke="#8CB3F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M816.7 159.1L856.6 179.1L826.5 194.1L786.6 174.1Z" fill="#18354E24"/>
+<path d="M785.2 170.9L825.1 190.8L825.1 174.8L785.2 154.9Z" fill="#42A89A"/>
+<path d="M855.1 175.8L825.1 190.8L825.1 174.8L855.1 159.8Z" fill="#186662"/>
+<path d="M815.2 139.8L855.1 159.8L825.1 174.8L785.2 154.9Z" fill="#94E5DB"/>
+<path d="M789.4,164L820.9,179.7" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M850.9,168.9L829.3,179.7" fill="none" stroke="#94E5DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M854 182.6v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="854" cy="169.6" rx="4.9" ry="9.1" fill="#45C6A1"/>
+<path d="M838.5 190.6v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="838.5" cy="180.6" rx="4.9" ry="7.2" fill="#45C6A1"/>
+<path d="M692.8 154.5L729.1 172.7L712.7 180.8L676.4 162.7Z" fill="#18354E24"/>
+<path d="M674.9 159.4L711.3 177.6L711.3 164.6L674.9 146.4Z" fill="#627DB8"/>
+<path d="M727.6 169.4L711.3 177.6L711.3 164.6L727.6 156.4Z" fill="#3A5590"/>
+<path d="M691.3 138.2L727.6 156.4L711.3 164.6L674.9 146.4Z" fill="#BBD4FC"/>
+<path d="M679.1,155.5L707,169.5" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+<path d="M723.4,165.5L715.5,169.5" fill="none" stroke="#BBD4FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<path d="M717.3 211.9v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="717.3" cy="201.9" rx="4.9" ry="7.2" fill="#45C6A1"/>
+<path d="M740 214.9v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="740" cy="200.9" rx="4.9" ry="9.8" fill="#45C6A1"/>
+<path d="M758.3 218.1v-6" fill="none" stroke="#186662" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="758.3" cy="208.1" rx="4.9" ry="7.2" fill="#45C6A1"/>
+<ellipse cx="749" cy="140" rx="24" ry="10" fill="#FF6C4D" opacity=".24"/>
+<ellipse cx="749" cy="140" rx="13" ry="5.5" fill="#FF6C4D"/>
+<path d="M749 135C744 127 718 100 718 82A31 31 0 1 1 780 82C780 100 754 127 749 135Z" fill="#FF6C4D" stroke="#FFB088" stroke-width="2"/>
+<path d="M740 76l-7 7 7 7 M758 76l7 7-7 7 M752 71l-6 24" fill="none" stroke="#FFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, 'Liberation Sans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<g transform="translate(52 46)">
+<path d="M0 14C-4 8-11 1-11-5a11 11 0 1 1 22 0C11 1 4 8 0 14Z" fill="#FF6C4D"/>
+<circle cx="0" cy="-5" r="4" fill="#101C2B"/>
+</g>
+<text x="76" y="55" font-size="29" font-weight="600" fill="#C3D5E9">明斯克</text>
+<path d="M208 34v22" fill="none" stroke="#263F55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230" y="55" font-size="29" font-weight="600" fill="#83C1FF">LV24 · Harvest</text>
+<text x="36" y="163" font-size="108" font-weight="700" fill="#F3F8FF" letter-spacing="-3">Paul</text>
+<text x="41" y="222" font-size="36" font-weight="600" fill="#C3D5E9">高级软件工程师</text>
+</g>
 </svg>
