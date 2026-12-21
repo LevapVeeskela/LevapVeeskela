@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-dark-ru.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-ru.svg">
-    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-ru.svg" alt="Павел · Старший инженер-программист из Минска · LV24 и «Жатва»" width="100%">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-ru.svg" alt="Павел · Старший инженер-программист / ИИ-автоматизатор · Минск · LV24" width="100%">
   </picture>
 </p>
 
@@ -22,7 +22,7 @@
 
 </div>
 
-Я **Павел**, старший инженер-программист из Минска. С **2017 года** работаю в продуктовых командах. Специализируюсь на **архитектуре ПО** и **разработке систем с ИИ**.
+Я **Павел**, старший инженер-программист / ИИ-автоматизатор из Минска. С **2017 года** работаю в продуктовых командах. Специализируюсь на **архитектуре ПО** и **разработке систем с ИИ**.
 
 В [LV24](https://lv24.by/about) я веду продукты от первых схем и моделей данных до публикации приложений в App Store и RuStore. Пишу серверный код и интерфейсы, разворачиваю сервисы и отвечаю за их работу после запуска.
 

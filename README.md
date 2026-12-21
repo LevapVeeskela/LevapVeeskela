@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-dark-en.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-en.svg">
-    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-en.svg" alt="Paul · Senior software engineer in Minsk · LV24 and Harvest" width="100%">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-en.svg" alt="Paul · Senior Software Engineer / AI Automation Specialist · Minsk · LV24" width="100%">
   </picture>
 </p>
 
@@ -22,7 +22,7 @@
 
 </div>
 
-I'm **Paul**, a senior software engineer based in Minsk. I've worked on product teams since **2017**, with a focus on **software architecture** and **AI engineering**.
+I'm **Paul**, a senior software engineer / AI automation specialist based in Minsk. I've worked on product teams since **2017**, with a focus on **software architecture** and **AI engineering**.
 
 At [LV24](https://lv24.by/about), I take products from the first architecture diagrams and data models through to release on the App Store and RuStore. I build the services and interfaces, deploy the software and keep it running after launch.
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" lang="en" role="img" aria-labelledby="title desc">
-<title id="title">Paul · Senior Software Engineer · Minsk</title>
-<desc id="desc">Minsk · LV24 · Harvest</desc>
+<title id="title">Paul · Senior Software Engineer / AI Automation Specialist · Minsk</title>
+<desc id="desc">Minsk · LV24</desc>
 <defs>
 <linearGradient id="paper" x2="1" y2=".3"><stop stop-color="#F6F9FC"/><stop offset=".99" stop-color="#E1F1FE"/></linearGradient>
 <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1263B0" opacity=".2"/></pattern>
@@ -110,8 +110,9 @@
 </g>
 <text x="76" y="55" font-size="29" font-weight="600" fill="#334960">Minsk</text>
 <path d="M190 34v22" fill="none" stroke="#D5E0E8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="212" y="55" font-size="29" font-weight="600" fill="#105EC3">LV24 · Harvest</text>
-<text x="36" y="163" font-size="108" font-weight="700" fill="#102337" letter-spacing="-3">Paul</text>
-<text x="41" y="222" font-size="36" font-weight="600" fill="#334960" textLength="418" lengthAdjust="spacingAndGlyphs">Senior Software Engineer</text>
+<text x="212" y="55" font-size="29" font-weight="600" fill="#105EC3">LV24</text>
+<text x="36" y="147" font-size="96" font-weight="700" fill="#102337" letter-spacing="-3">Paul</text>
+<text x="41" y="194" font-size="32" font-weight="600" fill="#334960">Senior Software Engineer</text>
+<text x="41" y="234" font-size="32" font-weight="600" fill="#105EC3">/ AI Automation Specialist</text>
 </g>
 </svg>

@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-dark-zh.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-zh.svg">
-    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-zh.svg" alt="Paul · 明斯克的高级软件工程师 · LV24 与 Harvest" width="100%">
+    <img src="https://raw.githubusercontent.com/LevapVeeskela/LevapVeeskela/main/assets/hero-light-zh.svg" alt="Paul · 高级软件工程师 / AI 自动化工程师 · 明斯克 · LV24" width="100%">
   </picture>
 </p>
 
@@ -22,7 +22,7 @@
 
 </div>
 
-我是 **Paul**，一名在明斯克工作的高级软件工程师。自 **2017 年**以来，我一直在产品团队工作，专注于**软件架构设计**和 **AI 工程**。
+我是 **Paul**，一名在明斯克工作的高级软件工程师 / AI 自动化工程师。自 **2017 年**以来，我一直在产品团队工作，专注于**软件架构设计**和 **AI 工程**。
 
 在 [LV24](https://lv24.by/about)，从绘制第一张架构图、设计数据模型，到把应用发布到 App Store 和 RuStore，我都亲自参与。我编写后端服务、开发界面、部署应用，也负责上线后的运维。
 
